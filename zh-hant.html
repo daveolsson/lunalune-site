@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>LunaLune — 連接亞洲優勢與北美市場</title>
+<meta name="description" content="LunaLune 立足溫哥華，為亞洲企業提供品牌策略、市場進入規劃、品牌本地化及業務啟動支援，協助亞洲品牌在北美紮根與成長。"/>
+<link rel="alternate" type="application/rss+xml" title="LunaLune Journal" href="/feed.xml"/>
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"/>
+<link rel="canonical" href="https://lunalune.ca/zh-hant.html"/>
+<link rel="alternate" hreflang="zh-Hans" href="https://lunalune.ca/zh.html"/>
+<link rel="alternate" hreflang="zh-Hant" href="https://lunalune.ca/zh-hant.html"/>
+<link rel="alternate" hreflang="en" href="https://lunalune.ca/"/>
+<meta name="theme-color" content="#0A1526"/>
+<link rel="icon" type="image/png" href="assets/favicon.png"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="LunaLune — 連接亞洲優勢與北美市場"/>
+<meta property="og:description" content="品牌策略、市場進入規劃、品牌本地化及業務啟動支援，協助亞洲品牌在北美紮根與成長。"/>
+<meta property="og:image" content="https://lunalune.ca/assets/og-image.jpg"/>
+<meta property="og:url" content="https://lunalune.ca/zh-hant.html"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="LunaLune — 連接亞洲優勢與北美市場"/>
+<meta name="twitter:description" content="協助亞洲品牌在北美紮根與成長。"/>
+<meta name="twitter:image" content="https://lunalune.ca/assets/og-image.jpg"/>
+<link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
+<script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500;600&family=Noto+Serif+TC:wght@300;400;500&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0A1526; --bg2:#0D1F3C; --ink:#F4EFE3; --mut:#B4C2D3;
+    --gold:#C9A84C; --champ:#EBD285; --serif:'Cormorant Garamond','Noto Serif TC','Songti TC',Georgia,serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:var(--bg);color:var(--ink)}
+  body{font-family:'Jost','Noto Sans TC','PingFang HK','Microsoft JhengHei',sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  button,input,select,textarea{font-family:inherit}
+
+  .liquid-glass{background:rgba(10,21,38,.42);background-blend-mode:luminosity;backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);
+    border:none;box-shadow:inset 0 1px 1px rgba(235,210,133,.14);position:relative;overflow:hidden}
+  .liquid-glass::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1.4px;
+    background:linear-gradient(180deg,rgba(235,210,133,.42) 0%,rgba(255,255,255,.12) 22%,rgba(255,255,255,0) 42%,rgba(255,255,255,0) 60%,rgba(235,210,133,.16) 80%,rgba(235,210,133,.42) 100%);
+    -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+
+  .fadein{opacity:0;transition:opacity 1s ease}.fadein.show{opacity:1}
+  .btn{padding:12px 32px;border-radius:10px;font-size:15px;font-weight:500;display:inline-block;transition:all .25s;cursor:pointer}
+  .btn-gold{background:var(--champ);color:var(--bg2)}.btn-gold:hover{background:var(--gold)}
+  .btn-glass{border:1px solid rgba(235,210,133,.5);color:var(--ink)}.btn-glass:hover{background:var(--champ);color:var(--bg2);border-color:var(--champ)}
+  .faq{max-width:900px;margin:0 auto}.faq-list{margin-top:28px;border-top:1px solid rgba(235,210,133,.2)}
+  .faq-i{border-bottom:1px solid rgba(235,210,133,.2);padding:20px 0}.faq-i summary{cursor:pointer;list-style:none;font-family:var(--serif);font-size:1.35rem;line-height:1.3;display:flex;justify-content:space-between;gap:16px}
+  .faq-i summary::-webkit-details-marker{display:none}.faq-i summary:after{content:"+";color:var(--champ);font-size:1.5rem;line-height:1}.faq-i[open] summary:after{content:"–"}
+  .faq-i p{margin-top:12px;color:var(--mut);font-weight:300;line-height:1.7;max-width:70ch}
+  .eyebrow{font-size:12px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+
+  /* ── hero ── */
+  .hero{position:relative;height:100vh;width:100%;overflow:hidden;display:flex;flex-direction:column}
+  /* clean hero: deep navy with soft champagne light — no video */
+  .hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden;
+    background:linear-gradient(90deg,rgba(10,21,38,.72) 0%,rgba(10,21,38,.35) 55%,rgba(10,21,38,.1) 100%),url(assets/poster.jpg) center/cover no-repeat,#0A1526}
+  .hero-bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;will-change:transform}
+  .hero-bg i:nth-child(1){width:46vw;height:46vw;right:-8vw;top:-10vw;background:radial-gradient(circle,rgba(201,168,76,.34),rgba(201,168,76,0) 68%);animation:drift1 26s ease-in-out infinite alternate}
+  .hero-bg i:nth-child(2){width:38vw;height:38vw;left:-10vw;bottom:-14vw;background:radial-gradient(circle,rgba(235,210,133,.16),rgba(235,210,133,0) 70%);animation:drift2 32s ease-in-out infinite alternate}
+  @keyframes drift1{to{transform:translate(-6vw,5vw) scale(1.12)}}
+  @keyframes drift2{to{transform:translate(7vw,-4vw) scale(1.1)}}
+  @media(prefers-reduced-motion:reduce){.hero-bg i{animation:none}}
+  .hero .scrim{position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:linear-gradient(to bottom,rgba(10,21,38,.62),rgba(10,21,38,.12) 15%,transparent 26%),
+      linear-gradient(to top,rgba(10,21,38,.88),rgba(10,21,38,.15) 42%,rgba(10,21,38,.05) 66%,transparent 82%)}
+  .pad{padding-left:clamp(24px,5vw,64px);padding-right:clamp(24px,5vw,64px)}
+  .navwrap{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:16px}
+  html{scroll-padding-top:96px}
+  nav{display:flex;align-items:center;justify-content:space-between;border-radius:14px;padding:14px 24px}
+  nav.liquid-glass{background:rgba(8,15,28,.74)}
+  .logo-img{height:30px;width:auto;display:block;filter:brightness(1.16) saturate(1.06)}
+  .nav-c{display:flex;gap:clamp(16px,2.2vw,36px)}
+  .nav-c a{font-size:12px;text-transform:uppercase;letter-spacing:.16em;color:var(--ink);opacity:.85;transition:color .2s,opacity .2s}
+  .nav-c a:hover{color:var(--champ);opacity:1}
+  @media(max-width:960px){.nav-c{display:none}.logo-img{height:24px}}
+  .burger{display:none;flex-direction:column;gap:5px;width:30px;background:none;border:none;cursor:pointer;padding:4px}
+  .burger span{display:block;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+  @media(max-width:960px){.burger{display:flex}}
+  .mmenu{position:fixed;inset:0;z-index:60;background:rgba(8,15,28,.985);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;opacity:0;pointer-events:none;transition:opacity .35s ease}
+  .mmenu.open{opacity:1;pointer-events:auto}
+  .mmenu a{font-family:var(--serif);font-weight:300;font-size:2.1rem;color:var(--ink);transition:color .2s}
+  .mmenu a:hover{color:var(--champ)}
+  .mmenu a.cta{font-family:'Jost',sans-serif;font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.16em;background:var(--champ);color:var(--bg2);padding:14px 34px;border-radius:10px;margin-top:14px}
+  .mclose{position:absolute;top:24px;right:26px;background:none;border:none;color:var(--ink);font-size:34px;line-height:1;cursor:pointer}
+
+  .hero-cities{position:absolute;z-index:2;left:0;top:clamp(120px,26vh,240px);display:flex;flex-direction:column;gap:16px}
+  .hero-cities::before{content:'';width:56px;height:1px;background:var(--gold)}
+  .hero-cities span{font-size:12px;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:var(--champ)}
+  .hero-cities em{font-style:normal;color:var(--gold);padding:0 .5em}
+  @media(max-width:520px){.hero-cities span{letter-spacing:.2em;font-size:11px}}
+  .hero-body{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(48px,6vw,64px)}
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:24px;align-items:end}
+  @media(min-width:1024px){.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+  .hero h1{font-family:var(--serif);font-weight:300;letter-spacing:0;line-height:1.03;margin-bottom:20px;font-size:clamp(1.95rem,6.8vw,5.8rem);color:var(--ink)}
+  .hero h1 .ln{display:block;opacity:1;transform:none;white-space:nowrap}
+  .hero h1 .ln.two{color:var(--champ)}
+  .hero h1 span{display:inline-block;opacity:0;transform:translateX(-18px);transition:opacity .5s ease,transform .5s ease}
+  .hero .sub{font-size:clamp(1rem,1.35vw,1.15rem);font-weight:300;color:#d7e0ec;margin-bottom:24px;max-width:42ch;line-height:1.6;text-wrap:pretty}
+  .hero .btns{display:flex;flex-wrap:wrap;gap:16px}
+  .tag{justify-self:start}@media(min-width:1024px){.tag{justify-self:end}}
+  .tag .card{width:fit-content;max-width:100%;border-radius:12px;padding:14px 24px;background:rgba(10,21,38,.6)}
+  .tag .card span{display:block;font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,1.5vw,1.4rem);line-height:1.4;color:var(--champ);white-space:nowrap}
+
+  /* ── shared ── */
+  .sec{max-width:1200px;margin:0 auto;padding:clamp(80px,10vw,140px) clamp(24px,5vw,64px)}
+  /* same-colour sections back to back: one gap, not two */
+  #services+#about,#journal+#contact{padding-top:clamp(24px,3vw,44px)}
+  #services{padding-bottom:clamp(72px,8vw,112px)}
+  h2{font-family:var(--serif);font-weight:300;letter-spacing:0;line-height:1.08;font-size:clamp(2.3rem,4.8vw,3.7rem);color:var(--ink)}
+  h2 em{font-family:var(--serif);font-style:italic;color:var(--champ);letter-spacing:0}
+  .rev{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.rev.in{opacity:1;transform:none}
+
+  .marq{overflow:hidden;display:flex;flex-direction:column;gap:12px;padding:44px 0}
+  .row{display:flex;gap:12px;width:max-content;will-change:transform}
+  .tile{width:360px;height:230px;border-radius:14px;object-fit:cover;flex:none}
+  @media(max-width:640px){.tile{width:240px;height:150px}}
+
+  .about-grid{display:grid;grid-template-columns:1fr;gap:44px;align-items:center;max-width:820px;margin:0 auto}
+  
+  .about p{color:var(--mut);font-weight:400;line-height:1.8;margin-top:18px;font-size:clamp(1rem,1.3vw,1.1rem)}
+  .about .pull{color:var(--ink);font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.45;border-left:2px solid var(--gold);padding-left:22px;margin:26px 0}
+  .about-img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:62% 50%;border-radius:18px;box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+
+  /* full-bleed band */
+  .band{position:relative;height:min(70vh,620px);display:flex;align-items:center;overflow:hidden}
+  .band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .band .ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,21,38,.94),rgba(10,21,38,.78) 55%,rgba(10,21,38,.5))}
+  .band .in{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:0 clamp(24px,5vw,64px);width:100%}
+  .band h3{font-family:var(--serif);font-weight:300;letter-spacing:0;line-height:1.08;font-size:clamp(2.1rem,4.4vw,3.5rem);max-width:20ch}
+  .band h3 b{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--champ)}
+  .band p{color:#e6edf5;font-weight:400;margin-top:16px;max-width:40ch;line-height:1.7}
+
+  .svc{display:grid;grid-template-columns:64px 1fr;gap:clamp(16px,3vw,48px);align-items:baseline;padding:clamp(24px,3.5vw,40px) 0;border-top:1px solid rgba(235,210,133,.18)}
+  .svc:last-child{border-bottom:1px solid rgba(235,210,133,.18)}
+  .svc .n{font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,1.8vw,1.7rem);color:var(--gold)}
+  .svc .nm{font-family:var(--serif);font-size:clamp(1.55rem,2.7vw,2.25rem);font-weight:400;letter-spacing:0}
+  .svc .ds{color:var(--mut);font-weight:400;line-height:1.7;margin-top:10px;max-width:60ch;font-size:clamp(1rem,1.25vw,1.08rem)}
+  .svc .items{margin-top:14px;font-size:11.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);line-height:2;max-width:72ch}
+  .svc .items span{white-space:nowrap}
+  .svc .items i{font-style:normal;opacity:.55;padding:0 .2em 0 .6em}
+  .lead{color:var(--mut);line-height:1.7;margin-top:18px;max-width:62ch;font-size:clamp(1rem,1.25vw,1.08rem)}
+  .pts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(24px,3vw,44px);margin-top:48px}
+  .pt{border-top:1px solid rgba(235,210,133,.22);padding-top:22px}
+  .pt .n{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--gold);margin-bottom:8px}
+  .pt h4{font-family:var(--serif);font-weight:400;font-size:clamp(1.35rem,2vw,1.65rem);line-height:1.2;color:var(--ink)}
+  .pt p{color:var(--mut);line-height:1.7;margin-top:10px;font-size:1rem}
+  .warm{background:var(--bg2)}
+  iframe[src*="calendar.google.com"]{background:#fff}
+  .book{margin-top:28px}.book p{margin:0 0 14px}
+
+  /* ── design pass 3 ── */
+  .rev{transition-delay:var(--d,0s)}
+  .rev.r-left{transform:translateX(-48px)}.rev.r-right{transform:translateX(48px)}.rev.r-zoom{transform:scale(.95)}
+  .rev.r-left.in,.rev.r-right.in,.rev.r-zoom.in{transform:none}
+  .rev.r-clip{opacity:1;transform:none;clip-path:inset(0 100% 0 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1)}
+  .rev.r-clip.from-r{clip-path:inset(0 0 0 100%)}
+  .rev.r-clip.in{clip-path:inset(0 0 0 0)}
+  #prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold),var(--champ));z-index:70}
+  /* headings: words rise into place */
+  .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0 .08em .14em 0;margin:0 -.08em -.14em 0}
+  .w>span{display:inline-block;transform:translateY(110%);transition:transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*60ms + .15s)}
+  .in .w>span{transform:none}
+  h2 em{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size 1.2s ease .8s}
+  .rev.in h2 em{background-size:100% 1px}
+  .lead{color:var(--mut);line-height:1.75;margin-top:18px;max-width:58ch;font-size:clamp(1rem,1.25vw,1.1rem)}
+  /* hero scroll cue */
+  .cue{position:absolute;left:50%;bottom:18px;z-index:3;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--champ)}
+  .cue i{width:1px;height:44px;background:rgba(235,210,133,.25);position:relative;overflow:hidden}
+  .cue i::after{content:'';position:absolute;left:0;top:-50%;width:1px;height:50%;background:var(--champ);animation:cue 2.2s ease-in-out infinite}
+  @keyframes cue{to{top:100%}}
+  @media(max-width:899px){.cue{display:none}}
+  /* services timeline */
+  .tl{position:relative;margin-top:clamp(56px,7vw,96px)}
+  .tl-line{position:absolute;left:13px;top:0;height:100%;width:1px;background:rgba(235,210,133,.16)}
+  .tl-line i{position:absolute;left:-1px;top:0;width:3px;height:0;border-radius:3px;background:linear-gradient(180deg,var(--gold),var(--champ));box-shadow:0 0 14px rgba(235,210,133,.55)}
+  .tl-step{position:relative;display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:22px;padding-bottom:clamp(56px,6.5vw,96px)}
+  .tl-step:last-of-type{padding-bottom:0}
+  .tl-node{grid-column:1;grid-row:1;width:27px;height:27px;border-radius:50%;border:1px solid rgba(235,210,133,.4);background:var(--bg);display:grid;place-items:center;position:relative;z-index:1;margin-top:6px;transition:border-color .6s,box-shadow .6s}
+  .tl-node::after{content:'';width:9px;height:9px;border-radius:50%;background:rgba(235,210,133,.25);transition:background .6s,transform .6s}
+  .tl-step.hit .tl-node{border-color:var(--champ);box-shadow:0 0 0 7px rgba(235,210,133,.07),0 0 26px rgba(235,210,133,.4)}
+  .tl-step.hit .tl-node::after{background:var(--champ);transform:scale(1.25)}
+  .tl-text{grid-column:2;grid-row:1}
+  .tl-media{grid-column:2;grid-row:2;margin-top:26px}
+  .tl-k{display:flex;align-items:baseline;gap:14px;font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+  .tl-k b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.7rem;letter-spacing:0;color:var(--champ)}
+  .tl-step h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.75rem,2.9vw,2.5rem);line-height:1.12;margin-top:8px;color:var(--ink)}
+  .tl-step p{color:var(--mut);line-height:1.75;margin-top:14px;max-width:44ch;font-size:clamp(1rem,1.2vw,1.06rem)}
+  .tl-get{margin-top:22px;font-size:10.5px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+  .tl-list{list-style:none;margin:10px 0 0;padding:0;max-width:44ch}
+  .tl-list li{position:relative;padding:7px 0 7px 22px;color:var(--cream,#F4EFE3);font-size:.98rem;line-height:1.55;border-bottom:1px solid rgba(235,210,133,.1)}
+  .tl-list li::before{content:'';position:absolute;left:0;top:1.02em;width:10px;height:1px;background:var(--gold)}
+  .tl-out{margin-top:20px;max-width:44ch;padding:14px 18px;border-left:2px solid var(--champ);background:linear-gradient(90deg,rgba(235,210,133,.09),rgba(235,210,133,0));color:var(--champ);font-family:var(--serif);font-style:italic;font-size:1.22rem;line-height:1.4}
+  .tl-out span{display:block;font-family:var(--sans,'Jost',sans-serif);font-style:normal;font-size:10px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+  .tl-step p{margin-top:12px}
+  .tl-img{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 44px 80px -44px rgba(0,0,0,.9)}
+  .tl-img .z{position:absolute;inset:0;transform:scale(1.14);transition:transform 2s cubic-bezier(.2,.7,.2,1)}
+  .tl-media.in .z{transform:none}
+  .tl-img img{display:block;width:100%;height:120%;margin-top:-10%;object-fit:cover;will-change:transform}
+  .tl-img::after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(235,210,133,.14)}
+  .tl-card{border:1px solid rgba(235,210,133,.2);border-radius:18px;aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;
+    background:radial-gradient(70% 70% at 50% 38%,rgba(235,210,133,.12),rgba(13,31,60,0) 70%),linear-gradient(160deg,#0D1F3C,#0A1526)}
+  .tl-card svg{width:42%;max-width:210px;overflow:visible}
+  .tl-card .dr{fill:none;stroke:var(--gold);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2s ease .5s}
+  .tl-card .dot{fill:var(--champ);opacity:0;transition:opacity .6s ease 2.2s}
+  .tl-media.in .dr{stroke-dashoffset:0}.tl-media.in .dot{opacity:1}
+  .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;padding:0 20px}
+  .tags span{font-size:10.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--champ);border:1px solid rgba(235,210,133,.28);border-radius:40px;padding:7px 13px}
+  @media(min-width:900px){
+    .tl-line{left:50%}
+    .tl-step{grid-template-columns:minmax(0,1fr) 96px minmax(0,1fr);column-gap:0;align-items:center}
+    .tl-node{grid-column:2;justify-self:center;margin-top:0}
+    .tl-text,.tl-media{grid-row:1;margin-top:0}
+    .tl-step{align-items:start}.tl-media{position:sticky;top:120px}
+    .tl-step:nth-of-type(odd) .tl-text{grid-column:1;justify-self:end;max-width:470px;width:100%}
+    .tl-step:nth-of-type(odd) .tl-media{grid-column:3}
+    .tl-step:nth-of-type(even) .tl-text{grid-column:3;max-width:470px}
+    .tl-step:nth-of-type(even) .tl-media{grid-column:1}
+  }
+  /* principles on cream */
+  .light{background:var(--cream,#F4EFE3);color:#0A1526}
+  .light h2{color:#0A1526}.light h2 em{color:#A8842F}.light .eyebrow{color:#A8842F}
+  .light .lead{color:#44536a}
+  .pts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(20px,2.6vw,36px);margin-top:48px}
+  .pr-card{position:relative;background:#FAF8F2;border:1px solid #E4DFD0;border-radius:18px;padding:34px 30px 32px;box-shadow:0 34px 60px -44px rgba(13,31,60,.45);transform-style:preserve-3d;will-change:transform}
+  .pr-card::before{content:'';position:absolute;left:30px;right:30px;top:0;height:2px;background:linear-gradient(90deg,#C9A84C,#EBD285);transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.7,.2,1) calc(var(--d,0s) + .4s)}
+  .pr-card.in::before{transform:scaleX(1)}
+  .pr-card .n{font-family:var(--serif);font-style:italic;font-size:3.2rem;line-height:1;color:#C9A84C;opacity:.55}
+  .pr-card{overflow:hidden}
+  .pr-img{position:relative;margin:-34px -30px 6px;aspect-ratio:16/10;overflow:hidden;border-radius:18px 18px 0 0}
+  .pr-img img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+  .pr-card.in .pr-img img{transform:none}
+  .pr-card:hover .pr-img img{transform:scale(1.04)}
+  .pr-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,31,60,0) 45%,rgba(13,31,60,.72))}
+  .pr-img .n{position:absolute;left:24px;bottom:12px;z-index:1;color:#EBD285;opacity:1}
+  .pr-card::before{z-index:2}
+  .pr-card h4{font-family:var(--serif);font-weight:500;font-size:clamp(1.45rem,2vw,1.75rem);line-height:1.2;color:#0D1F3C;margin-top:18px}
+  .pr-card p{color:#44536a;line-height:1.75;margin-top:12px;font-size:1rem}
+  /* our story */
+  .story{display:grid;grid-template-columns:1fr;gap:clamp(36px,6vw,96px)}
+  @media(min-width:960px){.story{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:start}}
+  .about .hl{font-family:var(--serif);font-weight:300;font-size:clamp(1.8rem,3.2vw,2.8rem);line-height:1.28;color:var(--ink);margin-top:34px}
+  .about .hl span{opacity:.16;transition:opacity .35s ease}.about .hl span.on{opacity:1}
+  .about .hl span.g{color:var(--champ);font-style:italic}
+  .story-body{padding-top:clamp(0px,1vw,12px)}
+  .story-body p{color:var(--mut);line-height:1.85;margin-top:20px;font-size:clamp(1rem,1.25vw,1.08rem)}
+  .story-body p:first-child{margin-top:0;color:var(--ink);font-size:clamp(1.1rem,1.5vw,1.25rem)}
+  .story-sign{margin-top:32px;padding-top:24px;border-top:1px solid rgba(235,210,133,.2);display:flex;flex-wrap:wrap;gap:10px 28px;font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--champ)}
+  /* opportunity band */
+  .band img{height:130%;top:-15%;will-change:transform}
+  .band .in{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}
+  @media(min-width:900px){.band .in{grid-template-columns:1.2fr .8fr}}
+  .stat{font-family:var(--serif);font-weight:300;color:var(--champ);font-size:clamp(4rem,10vw,8.5rem);line-height:.95}
+  .stat small{display:block;font-family:'Jost',sans-serif;font-size:12px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--ink);margin-top:14px;line-height:1.7}
+  @media(max-width:899px){.band{height:auto;padding:72px 0}.stat{font-size:4.2rem}}
+  /* gateway map */
+  .gate{background:radial-gradient(55% 60% at 70% 62%,rgba(201,168,76,.11),rgba(10,21,38,0) 70%),linear-gradient(180deg,#0A1526 0%,#0D1F3C 100%)}
+  .map{position:relative;margin-top:clamp(36px,5vw,64px)}
+  .route{display:block;width:100%;height:auto;overflow:visible;--p:0}
+  .route .land{fill:rgba(244,239,227,.07);stroke:rgba(235,210,133,.32);stroke-width:.7;stroke-linejoin:round;opacity:calc(.3 + var(--p)*.7)}
+  .route text{font-family:'Jost',sans-serif;font-size:10.5px;font-weight:500;letter-spacing:.18em;fill:#d5dde8;text-transform:uppercase}
+  .route text.v{fill:var(--champ);font-size:14px;letter-spacing:.24em}
+  .route text.rg{font-family:var(--serif);font-style:italic;font-weight:300;text-transform:none;letter-spacing:.06em;font-size:20px;fill:rgba(235,210,133,.42)}
+  .route text.sea{font-size:24px;fill:rgba(235,210,133,.3)}
+  @media(max-width:700px){.route text{font-size:21px;letter-spacing:.04em}.route text.v{font-size:25px}.route text.rg{font-size:30px}.route .hide-s{display:none}}
+  .route .arc{fill:none;stroke:url(#arcg);stroke-width:1.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--p))}
+  .route .on2{fill:none;stroke:var(--champ);stroke-width:1.3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:calc(1 - (var(--p) - .55)*2.2)}
+  .route .coast{fill:none;stroke:var(--champ);stroke-width:1.2;stroke-dasharray:2 5;opacity:calc((var(--p) - .55)*2.5)}
+  .route .late{opacity:calc((var(--p) - .6)*2.6)}
+  .route circle{fill:#d5dde8}.route circle.v{fill:var(--champ)}
+  .route .lights circle{fill:#fff;opacity:calc(var(--p)*.95);filter:drop-shadow(0 0 5px #EBD285)}
+  .route .ring{fill:none;stroke:var(--champ);stroke-width:1;transform-box:fill-box;transform-origin:center;animation:ring 3s ease-out infinite}
+  .route .ring.r2{animation-delay:1.5s}
+  @keyframes ring{0%{transform:scale(.5);opacity:.9}100%{transform:scale(4);opacity:0}}
+  .gate-pts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px clamp(20px,2.4vw,34px);margin-top:clamp(40px,5vw,64px)}
+  @media(min-width:1100px){.gate-pts{grid-template-columns:repeat(5,minmax(0,1fr))}}
+  .gp{border-top:1px solid rgba(235,210,133,.22);padding-top:20px}
+  .gp b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;color:var(--gold);font-size:1.2rem}
+  .gp h4{font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1.2;color:var(--ink);margin-top:6px}
+  .gp p{color:var(--mut);line-height:1.7;margin-top:10px;font-size:.96rem}
+  /* still mode (screenshots) and reduced motion */
+  .still .rev,.still .w>span,.still .tl-line i,.still .z,.still .dr,.still .pr-card::before,.still .pr-img img,.still .hl span{transition:none!important}
+  .still .about .hl span{opacity:1}
+  @media(prefers-reduced-motion:reduce){.rev,.rev.r-clip,.w>span{transition:none;opacity:1;transform:none;clip-path:none}.route .ring,.cue i::after{animation:none}.route{--p:1!important}.route .lights{display:none}.hl span{opacity:1}}
+  .svc .pr{display:block;font-family:var(--serif);font-style:italic;color:var(--champ);font-size:clamp(1.15rem,1.6vw,1.35rem);margin-top:6px}
+  .svc-note{color:var(--mut);font-weight:400;line-height:1.7;margin-top:28px;max-width:70ch;font-size:clamp(.9rem,1.1vw,1rem);border-top:1px solid rgba(235,210,133,.18);padding-top:22px}
+
+  /* BA-HOME-CSS */
+  .ba-home{margin-top:clamp(36px,5vw,52px);padding-bottom:clamp(40px,5vw,60px);border-bottom:1px solid rgba(235,210,133,.16)}
+  .ba-home-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+  /* /BA-HOME-CSS */
+  /* journal */
+  .jhead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+  .jall{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);white-space:nowrap;border-bottom:1px solid rgba(201,168,76,.4);padding-bottom:4px;transition:color .25s}
+  .jall:hover{color:var(--champ)}
+  .feat{display:grid;grid-template-columns:1fr;gap:36px;align-items:center;margin:48px 0 44px}
+  @media(min-width:900px){.feat{grid-template-columns:1.1fr 1fr;gap:56px}}
+  .feat-img{aspect-ratio:16/11;border-radius:18px;background-size:cover;background-position:center;box-shadow:0 40px 80px -50px rgba(0,0,0,.7)}
+  span.tag{display:inline-block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .feat h3{font-family:var(--serif);font-size:clamp(1.75rem,3vw,2.5rem);font-weight:400;line-height:1.14;letter-spacing:0;color:var(--ink)}
+  .feat p{color:var(--mut);font-weight:400;line-height:1.7;margin-top:16px;font-size:clamp(.95rem,1.3vw,1.1rem)}
+  .feat .meta{margin-top:18px;font-size:12px;letter-spacing:.08em;color:var(--gold);text-transform:uppercase}
+  .jcards{display:grid;grid-template-columns:1fr;gap:30px}
+  @media(min-width:760px){.jcards{grid-template-columns:repeat(3,1fr)}}
+  .jcard{display:block;transition:transform .35s}.jcard:hover{transform:translateY(-6px)}
+  .jcard .ci{aspect-ratio:3/2;border-radius:14px;background-size:cover;background-position:center;margin-bottom:16px}
+  .jcard h4{font-family:var(--serif);font-size:clamp(1.3rem,1.9vw,1.6rem);font-weight:400;line-height:1.24;color:var(--ink);margin-bottom:10px}
+  .jcard p{color:var(--mut);font-weight:300;line-height:1.65;font-size:14px}
+  .jcard .meta{margin-top:12px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+
+  footer{border-top:1px solid rgba(235,210,133,.16);padding:70px clamp(24px,5vw,64px);background:var(--bg2)}
+  .foot{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px}
+  .foot .big{font-family:var(--serif);font-style:italic;font-size:clamp(1.8rem,3.2vw,2.6rem);color:var(--ink)}
+  .foot .meta{color:var(--mut);font-size:14px;line-height:1.8}
+  .badge{position:fixed;bottom:12px;right:14px;font-size:10px;letter-spacing:2px;color:rgba(200,190,160,.4);text-transform:uppercase;z-index:60}
+
+  /* ── contact / inquiry form ── */
+  .contact-grid{display:grid;grid-template-columns:1fr;gap:48px;align-items:start}
+  @media(min-width:960px){.contact-grid{grid-template-columns:.9fr 1.1fr;gap:72px}}
+  .contact-intro p{color:var(--mut);font-weight:300;line-height:1.8;margin-top:18px;font-size:clamp(1rem,1.3vw,1.1rem);max-width:46ch}
+  .contact-offices{margin-top:34px;display:flex;flex-wrap:wrap;gap:34px}
+  .contact-office-label{font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+  .contact-office-address{color:var(--mut);font-weight:300;line-height:1.7;margin-top:10px;font-size:14px}
+  .contact-office-address a{color:var(--champ);border-bottom:1px solid rgba(201,168,76,.4)}
+  .form{border-radius:18px;padding:clamp(26px,3vw,40px)}
+  .form-row{display:grid;grid-template-columns:1fr;gap:20px}
+  @media(min-width:560px){.form-row{grid-template-columns:1fr 1fr}}
+  .form-group{display:flex;flex-direction:column;margin-bottom:20px}
+  .form-row .form-group{margin-bottom:0}
+  .form-label{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:9px}
+  .form-input,.form-select,.form-textarea{font-family:'Jost',sans-serif;font-size:15px;font-weight:300;color:var(--ink);
+    background:rgba(10,21,38,.55);border:1px solid rgba(235,210,133,.22);border-radius:10px;padding:13px 15px;width:100%;transition:border-color .2s,box-shadow .2s}
+  .form-input::placeholder,.form-textarea::placeholder{color:rgba(159,176,196,.55)}
+  .form-input:focus,.form-select:focus,.form-textarea:focus{outline:none;border-color:var(--champ);box-shadow:0 0 0 3px rgba(235,210,133,.12)}
+  .form-select{appearance:none;-webkit-appearance:none;cursor:pointer;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23C9A84C' d='M6 8 0 0h12z'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 15px center;padding-right:38px}
+  .form-select option{background:var(--bg2);color:var(--ink)}
+  .form-textarea{min-height:130px;resize:vertical;line-height:1.6}
+  .form-submit{margin-top:6px;border:none;background:var(--champ);color:var(--bg2);font-family:'Jost',sans-serif;font-size:13px;font-weight:500;
+    letter-spacing:.1em;text-transform:uppercase;padding:15px 34px;border-radius:10px;cursor:pointer;transition:background .25s}
+  .form-submit:hover{background:var(--gold)}
+  .form-note{color:var(--mut);font-weight:300;font-size:13px;margin-top:16px;line-height:1.6}
+  .hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
+
+  /* ── opening animation + scroll transitions ── */
+  html.ld-on{overflow:hidden}
+  #ld{position:fixed;inset:0;z-index:200;background:#0D1F3C;display:grid;place-items:center;
+    transition:transform 1s cubic-bezier(.76,0,.24,1)}
+  #ld.done{transform:translateY(-100%)}
+  .ld-c{position:relative;width:min(62vw,300px);aspect-ratio:1;display:grid;place-items:center}
+  .ld-c svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+  .ld-c circle{fill:none;stroke:#C9A84C;stroke-width:.5;stroke-dasharray:1;stroke-dashoffset:1}
+  .ld-c img{width:66%;height:auto;opacity:0;transform:translateY(10px);animation:ldin .9s .15s ease forwards}
+  @keyframes ldin{to{opacity:1;transform:none}}
+  .ld-l,.ld-n{position:absolute;bottom:clamp(20px,3vw,36px);font-size:11px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:#C9A84C}
+  .ld-l{left:clamp(20px,3vw,40px)}
+  .ld-n{right:clamp(20px,3vw,40px);font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);font-weight:300;letter-spacing:.04em;color:#EBD285;line-height:1}
+
+  .hero{position:sticky;top:0}
+  .hero::after{content:'';position:absolute;inset:0;z-index:6;background:#0A1526;opacity:var(--dim,0);pointer-events:none}
+  .hero-bg{transform:scale(1.14);transition:transform 1.8s cubic-bezier(.2,.7,.2,1);will-change:transform}
+  .ld-done .hero-bg{transform:scale(var(--hs,1))}
+  .ld-done.scrolled .hero-bg{transition:none}
+  .hero-body{will-change:transform,opacity}
+  .after{position:relative;z-index:1;background:var(--bg);border-radius:clamp(20px,3vw,36px) clamp(20px,3vw,36px) 0 0;
+    box-shadow:0 -30px 80px rgba(0,0,0,.45)}
+
+  .stmt{height:210vh;position:relative}
+  .stmt-in{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;
+    max-width:1280px;margin:0 auto;padding:0 clamp(24px,5vw,64px)}
+  .stmt p{font-family:var(--serif);font-weight:300;font-size:clamp(2.5rem,7.2vw,6.6rem);line-height:1.04;letter-spacing:-.01em;max-width:13ch}
+  .stmt .sw{color:rgba(244,239,227,.16);transition:color .35s ease}
+  .stmt .sw.on{color:var(--ink)}
+  .stmt .sw.g.on{color:var(--champ)}
+  .stmt .sw.g{font-style:italic}
+
+  .grow{padding:0 0 clamp(40px,6vw,90px)}
+  .grow-f{height:clamp(320px,62vw,92vh);overflow:hidden;clip-path:inset(var(--gy,7%) var(--gx,9%) round var(--gr,32px));will-change:clip-path}
+  .grow-f img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(var(--gs,1.22));will-change:transform}
+  @media(max-width:760px){.stmt{height:auto}.stmt-in{position:static;height:auto;padding-top:clamp(72px,20vw,110px);padding-bottom:clamp(48px,13vw,80px)}
+    .stmt p{font-size:clamp(2.6rem,12.4vw,4.4rem)}.grow{padding-bottom:24px}.grow-f{height:72vw}}
+  .still .stmt{height:auto}.still .stmt-in{position:static;height:auto;padding-top:clamp(80px,10vw,140px);padding-bottom:clamp(60px,8vw,110px)}
+  .still .stmt .sw{color:var(--ink);transition:none}.still .stmt .sw.g{color:var(--champ)}
+  .still .grow-f{clip-path:none}.still .grow-f img{transform:none}
+  @media(prefers-reduced-motion:reduce){.hero-bg{transition:none;transform:none}.stmt{height:auto}.stmt-in{position:static;height:auto;padding-top:90px;padding-bottom:70px}
+    .stmt .sw{color:var(--ink)}.stmt .sw.g{color:var(--champ)}.grow-f{clip-path:none}.grow-f img{transform:none}}
+  /* ── zh-Hant overrides ── */
+  *{font-style:normal!important}
+  .eyebrow,.tl-get,.tl-out span,.contact-office-label,.form-label,.story-sign{letter-spacing:.18em}
+  h2{line-height:1.3}.hero h1{line-height:1.25;letter-spacing:.02em}
+  .hero .sub,.lead,.tl-step p,.story-body p,.pr-card p,.gp p,.band p{line-height:1.9}
+  .tl-k b{font-size:2rem}.tl-step h3{margin-top:4px;line-height:1.3}
+  .tl-chips{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:12px;max-width:46ch}
+  .tl-chips span{font-size:.92rem;color:var(--cream,#F4EFE3);border:1px solid rgba(235,210,133,.28);border-radius:8px;padding:7px 12px;line-height:1.4}
+  .tl-out{font-size:1.02rem;line-height:1.75;font-family:inherit}
+  .about .hl{font-size:clamp(1.5rem,2.5vw,2.15rem);line-height:1.6}
+  .pr-card h4{line-height:1.4}.gp h4{line-height:1.4}
+  .tag .card span{font-size:clamp(1rem,1.3vw,1.2rem);letter-spacing:.06em}
+  .jnote{color:var(--mut);font-size:.92rem;margin-top:10px}
+  .eyebrow{font-size:13.5px}.tl-get,.tl-out span{font-size:12.5px}.contact-office-label,.form-label,.story-sign{font-size:12.5px}
+  .nav-c a,.jall,.feat .meta{font-size:13px}.btn,.form-submit{font-size:13.5px;letter-spacing:.12em}
+  h1,h2,h3,h4,.big{text-wrap:balance}.gp b{font-size:1.15rem}
+  .stmt p{max-width:none;line-height:1.25;letter-spacing:.02em;font-size:clamp(2.3rem,6.4vw,5.8rem)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://lunalune.ca/zh-hant.html", "inLanguage": "zh-Hant", "isPartOf": {"@type": "WebSite", "url": "https://lunalune.ca/", "name": "LunaLune"}, "about": {"@type": "Organization", "@id": "https://lunalune.ca/#org", "name": "LunaLune", "url": "https://lunalune.ca/", "email": "hello@lunalune.ca", "address": {"@type": "PostalAddress", "addressLocality": "Vancouver", "addressRegion": "BC", "addressCountry": "CA"}}}</script>
+</head>
+<body>
+<div id="ld" aria-hidden="true">
+  <div class="ld-c"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="49.5" pathLength="1"/></svg><img src="assets/logo@2x.png" alt=""></div>
+  <span class="ld-l">Asia Brands · Global Reach</span><span class="ld-n" id="ldn">000</span>
+</div>
+<script>(function(){var q=new URLSearchParams(location.search),seen=false;try{seen=sessionStorage.getItem('ll-intro')==='1'}catch(e){}
+  window.__STILL=q.has('show')||q.has('cap')||matchMedia('(prefers-reduced-motion:reduce)').matches;
+  window.__LD=(window.__STILL||seen)?0:1900;
+  if(!window.__LD){document.getElementById('ld').remove();document.documentElement.classList.add('ld-done');}
+  else{document.documentElement.classList.add('ld-on');try{sessionStorage.setItem('ll-intro','1')}catch(e){}}})();</script>
+  <div class="navwrap pad">
+    <nav class="liquid-glass">
+      <a href="#top"><img class="logo-img" src="assets/logo.png" srcset="assets/logo@2x.png 2x" alt="LunaLune"/></a>
+      <div class="nav-c"><a href="#services">服務</a><a href="#about">關於我們</a><a href="#vancouver">為何溫哥華</a><a href="#journal">市場洞察</a><a href="#contact">聯絡我們</a><a href="index.html" lang="en">EN</a><a href="zh.html" lang="zh-Hans">简体</a></div>
+      <button class="burger" id="burger" aria-label="開啟選單"><span></span><span></span><span></span></button>
+    </nav>
+    <div class="mmenu" id="mmenu">
+      <button class="mclose" id="mclose" aria-label="關閉選單">&times;</button>
+      <a href="#services">服務</a><a href="#about">關於我們</a><a href="#vancouver">為何溫哥華</a><a href="#journal">市場洞察</a><a href="#contact">聯絡我們</a><a href="index.html" lang="en">EN</a><a href="zh.html" lang="zh-Hans">简体</a>
+      <a class="cta book-open" href="#contact">預約諮詢</a>
+    </div>
+  </div>
+<div id="prog" aria-hidden="true"></div>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"><i></i><i></i></div>
+  <div class="scrim"></div>
+  <div class="hero-body pad">
+    <div class="hero-grid">
+      <div>
+        <h1 id="heading" data-text="連接亞洲優勢與
+北美市場"></h1>
+        <p class="sub fadein" data-delay="800">我們協助亞洲企業開拓北美市場，並實現持續增長。透過明確市場定位、推動品牌本地化、支援業務啟動與業務發展，幫助企業將自身優勢轉化為在北美市場的競爭力。</p>
+        <div class="btns fadein" data-delay="1200">
+          <a class="btn btn-gold book-open" href="#contact">預約諮詢</a>
+          <a class="btn btn-glass liquid-glass" href="#services">了解服務</a>
+        </div>
+      </div>
+      <div class="tag fadein" data-delay="1400">
+        <div class="card liquid-glass"><span>品牌策略 · 市場進入<br>品牌本地化 · 啟動支援</span></div>
+      </div>
+    </div>
+  </div>
+  <a class="cue" href="#services" aria-label="向下瀏覽服務">向下瀏覽<i></i></a>
+</section>
+
+<div class="after">
+<!-- ── STATEMENT (lights up on scroll) ── -->
+<section class="stmt" id="stmt"><div class="stmt-in">
+  <div class="eyebrow">我們如何協助品牌在北美成長</div>
+  <p id="stmt-t" data-text="協助亞洲品牌|在北美*紮根與成長*"></p>
+</div></section>
+
+<!-- ── GROWING PHOTO ── -->
+<section class="grow" id="grow" aria-hidden="true"><div class="grow-f"><img src="assets/scene-vancouver.jpg" srcset="assets/scene-vancouver.jpg 1600w, assets/scene-vancouver-3200.jpg 3200w" sizes="100vw" alt="" width="1600" height="1199"></div></section>
+
+<!-- ── MARQUEE ── -->
+<section class="marq" id="marquee" aria-hidden="true"><div class="row" id="row1"></div><div class="row" id="row2"></div></section>
+
+<!-- ── SERVICES ── -->
+<section class="sec" id="services">
+  <div class="rev"><div class="eyebrow">我們的服務</div><h2>從策略定位到<em>業務啟動</em></h2>
+  <p class="lead">從市場探索、業務啟動到持續增長，我們構建了五個階段的專業服務體系，每個階段均提供具有實際應用價值的交付成果。企業既可以選擇全方位服務，也可以根據自身發展階段與實際需求，靈活選擇相應的服務模組。</p></div>
+  <div class="tl" id="tl">
+    <div class="tl-line" aria-hidden="true"><i></i></div>
+    <article class="tl-step">
+      <div class="tl-node" aria-hidden="true"></div>
+      <div class="tl-text rev r-left"><div class="tl-k"><b>01</b></div><h3>商業可行性評估</h3><p>在企業投入更多資源之前，對產品在北美市場的商業潛力及市場進入條件進行初步評估，為後續投資與市場拓展決策提供依據。</p><div class="tl-get">服務內容</div><div class="tl-chips"><span>市場需求分析</span><span>市場准入與合規分析</span><span>市場準備度分析</span><span>綜合評估報告</span></div><div class="tl-out"><span>預期成果</span>明確企業現階段是否具備進入北美市場的條件、是否需要進一步完善準備，或暫不適宜進入，並提出相應的改進方向與行動建議。</div></div>
+      <div class="tl-media rev r-clip from-r"><div class="tl-img"><div class="z"><img src="assets/tl-assess.jpg" alt="" decoding="async" width="960" height="720" data-par=".06"></div></div></div>
+    </article>
+    <article class="tl-step">
+      <div class="tl-node" aria-hidden="true"></div>
+      <div class="tl-text rev r-right"><div class="tl-k"><b>02</b></div><h3>品牌策略與定位</h3><p>明確品牌在北美市場的目標客戶群與差異化競爭優勢，回答兩個核心商業問題：我們的目標客戶是誰？他們為什麼選擇我們？</p><div class="tl-get">服務內容</div><div class="tl-chips"><span>目標客戶群分析</span><span>市場競爭格局分析</span><span>品牌定位與核心價值主張</span><span>產品定價策略</span></div><div class="tl-out"><span>預期成果</span>形成清晰的品牌策略定位，為後續產品定價、包裝設計及渠道選擇提供統一的策略指引。</div></div>
+      <div class="tl-media rev r-clip"><div class="tl-img"><div class="z"><img src="assets/tl-define.jpg" alt="" decoding="async" width="960" height="720" data-par=".06"></div></div></div>
+    </article>
+    <article class="tl-step">
+      <div class="tl-node" aria-hidden="true"></div>
+      <div class="tl-text rev r-left"><div class="tl-k"><b>03</b></div><h3>市場進入規劃</h3><p>明確北美市場的切入點、銷售渠道及所需的資源投入，為企業制定切實可行的市場進入方案。</p><div class="tl-get">服務內容</div><div class="tl-chips"><span>目標市場與渠道規劃</span><span>成本與盈利測算</span><span>進口與合規路徑規劃</span><span>階段性實施路線圖</span></div><div class="tl-out"><span>預期成果</span>形成一套可供企業進行策略決策的市場進入方案，明確各階段的投入計劃、推進條件及關鍵決策節點。</div></div>
+      <div class="tl-media rev r-clip from-r"><div class="tl-img"><div class="z"><img src="assets/tl-plan.jpg" alt="" decoding="async" width="960" height="720" data-par=".06"></div></div></div>
+    </article>
+    <article class="tl-step">
+      <div class="tl-node" aria-hidden="true"></div>
+      <div class="tl-text rev r-right"><div class="tl-k"><b>04</b></div><h3>品牌本地化</h3><p>在保留品牌核心價值與獨特性的基礎上，優化品牌在北美市場的表達方式，使其更容易被當地消費者理解、接受與認可。</p><div class="tl-get">服務內容</div><div class="tl-chips"><span>品牌名稱與標語評估</span><span>產品與包裝文案本地化</span><span>品牌傳播內容本地化</span><span>品牌核心元素識別與保留</span></div><div class="tl-out"><span>預期成果</span>在保留品牌核心價值與獨特性的同時，實現符合北美文化語境和消費者認知習慣的品牌表達。</div></div>
+      <div class="tl-media rev r-clip"><div class="tl-img"><div class="z"><img src="assets/tl-adapt.jpg" alt="" decoding="async" width="960" height="720" data-par=".06"></div></div></div>
+    </article>
+    <article class="tl-step">
+      <div class="tl-node" aria-hidden="true"></div>
+      <div class="tl-text rev r-left"><div class="tl-k"><b>05</b></div><h3>業務啟動與執行支援</h3><p>協助企業在北美開展業務，並提供持續的本地支援，幫助企業以更輕量、更靈活的方式開展北美業務。</p><div class="tl-get">服務內容</div><div class="tl-chips"><span>本地商業資源配對</span><span>市場啟動與推廣規劃</span><span>本地商務聯絡支援</span><span>項目進度跟進與檢討</span></div><div class="tl-out"><span>預期成果</span>推動品牌進入北美銷售渠道或開設實體業務，並透過持續的本地支援，支援企業在北美市場的後續經營與發展。</div></div>
+      <div class="tl-media rev r-clip from-r"><div class="tl-img"><div class="z"><img src="assets/tl-launch.jpg" alt="" decoding="async" width="960" height="720" data-par=".06"></div></div></div>
+    </article>
+  </div>
+  <p class="svc-note rev">不確定從哪一步開始？歡迎先了解「商業可行性評估」。<a href="#contact" style="color:var(--champ)">留言查詢</a>或<a class="book-open" href="#contact" style="color:var(--champ)">預約諮詢</a>。</p>
+</section>
+
+<!-- ── ABOUT ── -->
+<section class="sec about" id="about">
+  <div class="story">
+    <div class="rev r-left">
+      <div class="eyebrow">關於我們</div>
+      <h2>始於對品牌拓展海外的<em>洞察與理解</em></h2>
+      <p class="hl" id="hl">許多優秀的亞洲品牌|在北美市場|並不缺乏實力，|卻常常遇到挑戰。|問題往往不在於|*產品本身，|而在於拓展海外的|*策略與路徑|需要調整。</p>
+    </div>
+    <div class="story-body rev r-right" style="--d:.2s">
+      <p>正是基於對這些普遍存在的海外拓展難題的觀察與思考，我們創立了 LunaLune。</p>
+      <p>我們看到，能夠在北美取得成功的品牌，並不會改變自己的核心價值，而是找到能夠被當地消費者理解和認同的品牌表達方式，並在投入資源之前，制定清晰、切實可行的市場進入及拓展策略。</p>
+      <p>我們的團隊擁有橫跨亞洲與北美的商業實踐經驗，既理解亞洲企業的商業邏輯與拓展海外的策略需求，也熟悉北美市場的商業環境及從策略到執行的實踐過程。</p>
+      <p>我們的團隊常駐加拿大溫哥華及亞洲主要城市，並以粵語、普通話及英語為企業提供專業服務。</p>
+      <div class="story-sign"><span>總部位於溫哥華</span><span>連接亞洲與北美</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PRINCIPLES ── -->
+<section class="light" id="principles"><div class="sec">
+  <div class="rev"><div class="eyebrow">我們的理念</div><h2>我們所秉持的理念，<em>決定了服務方式</em></h2></div>
+  <div class="pts">
+    <div class="pr-card rev r-zoom tilt" style="--d:0s"><div class="pr-img"><img src="assets/pr-plan.jpg" alt="" loading="lazy" decoding="async" width="800" height="520"><div class="n">01</div></div><h4>基於獨特需求制定相應策略</h4><p>每個品牌所處的行業類別、價格定位、合規要求及市場競爭環境各不相同。我們不套用標準化範本，也不採用千篇一律的商業方案，而是基於企業的策略發展需求、實際經營數據與目標市場的具體情況，制定具針對性的商業策略。</p></div>
+    <div class="pr-card rev r-zoom tilt" style="--d:.15s"><div class="pr-img"><img src="assets/pr-rooted.jpg" alt="" loading="lazy" decoding="async" width="800" height="520"><div class="n">02</div></div><h4>保留品牌本色，贏得本地認同</h4><p>品牌的文化根基與獨特性是其競爭優勢，而非拓展海外的障礙。我們在保留品牌核心價值與特色的基礎上，透過跨文化轉譯，優化品牌在北美市場的表達方式，使其更容易被當地消費者理解、認同與選擇。</p></div>
+    <div class="pr-card rev r-zoom tilt" style="--d:.3s"><div class="pr-img"><img src="assets/pr-results.jpg" alt="" loading="lazy" decoding="async" width="800" height="520"><div class="n">03</div></div><h4>以實際商業成果衡量價值</h4><p>策略的價值最終體現在實際的市場表現與商業成果上。我們的服務不止於方案交付，而是持續參與後續推進，圍繞與企業共同制定的階段性目標與關鍵里程碑，跟進項目進展，持續優化行動方案。</p></div>
+  </div>
+</div></section>
+
+<!-- ── THE OPPORTUNITY band ── -->
+<section class="band">
+  <img src="assets/scene-vancouver.jpg" srcset="assets/scene-vancouver.jpg 1600w, assets/scene-vancouver-3200.jpg 3200w" sizes="100vw" alt="溫哥華海港、市中心天際線與遠山" data-par=".12"/>
+  <div class="ov"></div>
+  <div class="in rev"><div>
+    <div class="eyebrow">市場機遇</div>
+    <h3>北美市場大有可為，<b>值得開拓及深耕。</b></h3>
+    <p>從亞洲美食、美妝、生活方式產品，到智能科技與創意設計，越來越多的亞洲產品與品牌正融入北美主流消費市場，並受到當地消費者的關注與青睞。能否把握這一市場機遇，關鍵在於企業是否具備清晰的市場定位與切實可行的市場拓展策略。</p>
+  </div>
+  </div>
+</section>
+
+<!-- ── WHY VANCOUVER ── -->
+<section class="gate" id="vancouver"><div class="sec">
+  <div class="rev"><div class="eyebrow">北美首站：溫哥華</div><h2>連接亞洲與北美的<em>天然門戶</em></h2>
+  <p class="lead">溫哥華擁有龐大的亞裔消費群體、便捷的跨太平洋貿易通道以及多元化的零售商業生態。對於有志於拓展北美市場的亞洲品牌而言，溫哥華既是理想的市場切入點，也是進一步拓展北美業務的策略支點。</p></div>
+  <div class="map rev r-zoom"><svg class="route" id="route" viewBox="0 0 1000 434" role="img" aria-label="太平洋地圖：由首爾、東京、上海、深圳、香港及新加坡通往溫哥華，再延伸至西雅圖、三藩市、洛杉磯、多倫多及紐約的路線"><defs><linearGradient id="arcg" x1="0" x2="1"><stop offset="0" stop-color="#C9A84C" stop-opacity=".35"/><stop offset="1" stop-color="#EBD285"/></linearGradient><linearGradient id="fadeg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".14" stop-color="#fff"/><stop offset=".86" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="fadev" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".22" stop-color="#fff"/><stop offset=".85" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="fadeV"><rect width="1000" height="434" fill="url(#fadev)"/></mask><mask id="fade"><rect width="1000" height="434" fill="url(#fadeg)"/></mask><clipPath id="clipm"><rect width="1000" height="434"/></clipPath></defs><g mask="url(#fadeV)"><g clip-path="url(#clipm)" mask="url(#fade)"><path class="land" d="M262 462L264 466L267 464L268 466L271 468L270 470L271 474L272 477L274 481L274 484L275 487L281 490L284 492L287 494L289 499L291 504L293 503L295 505L297 510L300 513L302 515L306 519L307 524L307 527L307 530L309 534L309 539L308 542L307 547L307 550L306 554L304 559L301 561L299 566L297 569L296 574L294 577L293 581L292 585L290 589L284 589L280 592L278 594L275 596L271 594L268 593L269 590L266 591L262 595L258 593L256 593L253 592L248 590L245 587L244 582L243 579L241 577L236 576L238 573L237 569L235 573L230 574L233 571L234 568L235 565L235 561L231 565L228 567L226 572L223 570L223 567L220 562L217 560L212 556L209 556L204 553L196 553L190 555L184 557L180 557L175 560L171 561L170 564L168 566L164 566L161 567L157 566L154 566L150 567L148 570L144 571L142 573L138 573L135 573L130 569L127 568L128 565L130 564L131 561L131 557L131 553L128 548L127 545L128 542L126 538L123 534L123 530L120 526L120 524L122 526L120 521L122 523L124 525L124 522L121 518L120 515L120 512L122 508L121 505L123 501L124 505L126 502L130 500L132 498L135 496L138 496L143 494L145 494L147 492L150 492L155 491L158 489L159 486L162 484L162 479L165 475L167 479L169 478L167 476L169 473L171 474L172 471L174 468L175 466L178 465L180 465L182 463L184 462L188 464L190 467L193 467L196 468L195 465L198 461L200 460L201 456L204 454L206 455L210 454L210 451L207 450L209 449L212 450L215 452L219 453L223 454L226 453L229 453L231 455L230 457L228 459L227 462L225 464L224 466L228 470L231 472L234 474L237 477L241 478L246 481L249 479L250 477L251 475L252 472L253 468L253 466L252 461L253 458L253 455L254 453L255 450L257 447L258 449L259 452L260 455L262 457L262 460ZM350 446L351 448L348 448L346 445L349 446ZM154 445L146 441L150 441L153 442L155 443ZM344 443L339 443L338 440L341 441L343 442ZM348 442L343 438L342 436L346 439L348 442ZM172 444L168 445L170 440L174 438L179 436L182 436L186 436L184 437L179 439L175 441L172 444ZM141 434L143 436L146 435L147 437L141 438L138 439L136 439L137 436L140 436L141 434ZM165 434L164 437L157 438L151 438L154 435L157 437L160 436L165 434ZM339 436L336 435L333 433L331 431L334 432L338 434L339 436ZM328 431L325 430L323 428L326 429L328 431ZM97 428L106 429L107 427L116 429L118 432L125 433L131 436L125 438L120 436L116 436L111 435L107 435L101 433L98 432L96 433L87 431L86 429L82 429L85 424L91 424L95 426L97 428ZM220 426L218 429L218 425L218 424L219 422L220 423ZM320 428L317 427L315 424L314 420L316 422L319 425L321 427ZM302 422L299 422L296 425L294 426L291 426L287 425L285 423L289 423L292 422L292 420L294 422L296 422L298 420L300 419L300 416L303 416L303 419L302 422ZM185 413L183 414L180 413L179 411L184 411L185 413ZM200 411L202 414L198 412L194 412L191 412L188 412L189 410L195 409L200 411ZM307 417L306 419L305 416L304 414L302 413L299 411L296 409L297 408L299 409L301 410L303 411L305 413L307 415L307 417ZM218 402L219 409L224 412L228 407L233 404L237 404L241 406L245 408L250 408L258 412L267 414L270 417L273 419L274 422L281 425L283 427L278 428L279 431L283 434L286 439L289 439L293 442L296 445L293 447L291 445L287 445L283 444L279 441L276 439L274 434L268 432L264 434L261 435L261 439L258 440L255 440L250 439L246 435L241 435L240 436L234 436L236 432L239 431L238 426L236 422L226 418L222 417L215 413L214 415L211 414L207 409L213 408L216 408L209 407L207 404L203 403L201 401L207 399L209 398L217 400L218 402ZM176 389L172 394L168 395L164 394L156 394L152 395L151 399L155 403L158 401L167 399L166 401L164 401L162 403L158 405L163 411L162 413L166 418L166 421L163 423L161 421L164 417L159 419L158 418L159 416L155 413L156 409L152 410L153 416L153 422L150 423L148 422L149 417L149 413L145 409L147 406L148 403L150 395L151 394L155 390L159 391L165 392L170 392L175 388ZM192 391L192 395L189 395L189 397L190 400L187 397L186 391L187 388L188 386L189 388L191 389ZM84 424L79 424L75 420L69 416L67 413L63 409L61 406L57 399L53 395L52 391L50 388L46 385L43 381L40 378L35 373L34 370L37 370L45 371L49 376L53 379L55 381L60 386L64 386L68 390L71 394L75 396L73 400L76 401L78 405L80 407L83 408L85 411L84 417L84 424ZM141 388L146 392L141 392L139 396L139 400L135 403L135 408L133 415L127 416L125 413L121 412L119 411L114 413L112 410L109 411L105 410L104 404L102 402L99 398L99 394L99 390L102 387L106 388L109 387L110 383L112 383L118 382L121 378L124 375L125 373L129 370L133 367L135 363L140 366L143 369L147 371L144 373L144 375L141 377L138 381L142 385L141 388ZM181 356L182 360L182 362L180 367L178 362L176 364L178 368L176 370L171 367L170 364L171 361L168 359L166 361L164 361L161 364L162 358L165 357L167 355L169 357L173 356L173 354L177 354L176 350L180 352L181 355ZM996 348L992 349L992 345L995 344L996 348ZM170 347L168 349L167 352L165 353L162 350L164 348L165 345L167 344L167 347L170 343L170 347ZM144 352L138 357L140 353L143 350L146 347L149 342L149 346L146 349L144 352ZM160 340L163 341L166 341L163 345L160 347L160 344L161 342L160 340ZM177 338L178 344L175 342L176 347L174 348L173 345L171 342L174 342L171 336L176 337L177 338ZM158 334L157 338L155 336L152 332L157 332L158 334ZM157 307L160 309L162 307L161 311L163 314L162 318L159 320L158 324L159 328L162 328L164 328L170 331L169 333L171 334L170 337L167 334L165 332L164 333L161 331L156 331L154 330L156 327L154 326L151 325L151 323L150 318L152 320L153 312L154 307L157 307ZM974 309L972 310L969 310L966 310L967 307L970 307L973 308ZM920 310L916 311L913 309L916 307L920 308L923 309L920 310ZM941 301L945 301L949 300L952 302L954 303L956 303L958 305L961 307L959 309L957 308L953 308L950 309L948 308L946 312L945 310L942 309L939 309L937 309L934 310L932 308L937 307L940 308L942 307L940 304L937 302L938 300L941 301ZM105 306L101 309L97 307L97 303L100 301L105 299L107 299L109 301L106 304L105 306ZM549 304L548 303L547 301L548 300L550 299L552 301L553 302L551 304ZM547 297L544 296L547 296ZM544 294L541 294L544 294ZM539 293L537 292L539 293ZM531 290L529 289L531 289ZM907 286L909 288L913 287L915 288L919 291L922 294L926 295L930 296L933 298L929 300L926 300L923 300L916 301L919 298L917 296L914 296L913 295L912 292L909 292L905 291L903 290L897 289L895 288L897 287L893 286L889 289L887 290L884 291L882 290L885 289L886 287L888 286L890 285L894 284L899 284L903 284L907 286ZM917 281L915 278L913 277L914 273L917 278L917 281ZM156 286L154 290L152 286L151 282L154 277L158 273L160 274L159 277L156 286ZM916 266L911 267L913 265L916 265ZM920 266L919 270L918 266L916 264L920 266ZM220 225L221 227L218 230L216 228L214 229L212 233L209 231L209 229L212 225L215 226L217 223L220 225ZM250 207L248 212L249 215L246 219L240 222L232 222L225 229L222 226L222 222L214 223L208 226L203 226L208 230L204 240L201 242L199 240L200 235L197 233L195 229L200 228L202 224L207 221L210 217L220 216L225 217L230 206L233 209L240 203L243 201L246 193L245 187L247 183L252 181L254 190L254 195L250 201L250 207ZM264 163L267 165L270 162L271 169L264 171L260 178L253 173L250 180L245 180L244 174L247 169L252 169L253 159L255 154L260 161L264 163ZM983 147L986 148L991 148L988 151L980 149L979 146L981 144L983 147ZM991 130L989 130L983 127L979 124L987 125L991 128ZM700 134L698 135L690 132L689 129L685 126L684 124L679 123L677 119L683 119L685 120L690 121L691 123L694 127L698 130L700 134ZM1018 118L1015 124L1018 122L1021 123L1020 126L1024 128L1026 126L1031 128L1029 134L1033 133L1033 136L1035 141L1033 147L1027 146L1028 140L1022 145L1019 145L1022 142L1018 140L1013 140L1003 140L1003 138L1006 136L1004 134L1008 129L1012 118L1015 113L1019 111L1022 111L1021 113L1018 118ZM657 92L662 91L660 100L664 107L660 103L658 100L655 97L655 94L655 91L657 92ZM262 118L267 130L260 128L257 138L262 146L262 150L258 146L255 151L254 146L255 139L254 131L255 126L256 116L253 109L253 98L258 94L256 91L258 89L259 95L261 102L261 110L262 118ZM561 66L557 70L554 67L553 63L558 60L560 59L563 59L565 62L561 66ZM502 41L499 43L496 41L493 38L498 37L502 37L502 41ZM909 19L907 24L905 24L904 21L906 17L909 19ZM897 14L891 19L888 19L887 16L890 11L897 12ZM473 2L476 4L479 3L483 6L487 7L483 11L480 9L478 7L474 7L473 2ZM881 -18L882 -13L885 -15L887 -12L893 -8L898 -5L898 0L902 -1L905 3L901 6L894 4L891 -1L886 5L880 10L878 4L872 5L876 0L876 -9L878 -19L881 -18ZM925 -36L920 -35L919 -41L921 -48L925 -50L929 -47L929 -41L925 -36ZM434 -59L446 -49L458 -37L457 -29L461 -26L460 -35L472 -33L482 -22L477 -17L469 -16L469 -5L467 -3L463 -3L459 -7L453 -10L452 -15L447 -17L442 -15L439 -19L440 -24L435 -21L437 -16L434 -11L428 -6L422 -7L426 -1L429 8L431 11L432 15L430 18L422 15L408 23L404 24L397 31L390 37L388 41L382 35L369 42L367 39L363 43L356 41L355 48L349 56L349 60L355 62L354 75L350 75L348 82L350 85L341 90L340 99L333 101L331 108L324 116L323 110L321 99L318 81L320 69L324 64L325 60L332 58L340 47L348 37L357 29L361 15L355 16L352 24L340 35L336 23L324 26L312 43L316 48L306 51L298 52L299 45L291 43L286 48L271 46L256 49L240 67L222 86L230 87L232 93L237 94L240 90L245 91L252 100L252 106L248 114L248 123L246 134L238 144L237 149L230 157L224 165L221 169L215 172L212 172L209 169L203 174L202 176L198 178L197 180L197 185L194 186L192 189L189 190L186 191L186 194L188 196L190 198L194 206L196 209L196 216L194 219L190 220L186 223L182 223L181 220L182 216L180 210L183 209L180 204L178 202L176 204L174 202L174 199L175 197L176 194L173 192L171 190L164 192L161 195L156 197L158 194L157 192L161 187L159 184L155 186L149 191L146 195L142 195L139 198L142 202L146 203L146 205L150 207L155 203L159 205L162 205L163 208L156 210L154 213L149 216L147 220L152 223L154 229L157 234L160 238L160 243L157 244L158 247L161 249L160 253L159 257L156 258L153 264L149 270L145 277L138 281L132 286L126 286L123 289L122 287L119 289L112 292L107 293L106 298L103 298L102 295L103 293L97 291L95 292L88 296L84 301L83 305L87 310L91 316L96 319L98 323L101 332L100 341L96 344L91 347L87 351L81 355L79 352L81 349L77 346L73 346L71 343L69 338L65 336L61 336L61 332L57 332L57 338L54 345L53 349L53 352L56 353L58 357L59 361L61 364L64 364L67 367L71 370L73 373L73 376L72 379L73 383L75 384L77 388L73 390L69 387L63 383L63 381L60 378L59 374L58 371L58 368L57 366L55 364L54 361L52 359L50 357L49 359L48 357L48 354L50 349L49 346L51 342L49 339L50 334L48 331L46 325L45 319L43 315L40 318L35 321L32 321L29 320L31 313L30 309L26 303L24 301L21 296L19 294L19 291L18 289L16 286L12 286L12 288L11 291L9 290L5 289L4 291L1 291L-5 292L-5 296L-7 299L-14 302L-19 308L-23 311L-27 315L-30 318L-34 320L-36 320L-38 324L-37 330L-36 334L-38 339L-38 347L-41 347L-43 351L-42 353L-46 354L-47 357L-49 358L-54 354L-56 347L-58 342L-59 340L-62 336L-63 330L-64 326L-68 320L-70 310L-72 304L-72 298L-73 293L-79 296L-83 295L-89 289L-87 287L-88 285L-94 281L-97 280L-98 276L-102 272L-111 273L-118 273L-125 274L-134 272L-139 271L-144 270L-146 264L-149 263L-152 264L-157 267L-163 265L-168 261L-172 259L-175 254L-179 247L-181 248L-184 246L-186 248L-189 248L-188 250L-187 256L-185 260L-183 261L-182 263L-179 265L-178 268L-178 271L-177 273L-175 276L-176 272L-174 269L-172 270L-172 273L-173 276L-172 278L-167 279L-163 279L-160 279L-157 275L-154 272L-151 269L-149 267L-149 270L-149 275L-147 278L-144 280L-141 281L-138 282L-136 285L-135 286L-133 288L-135 291L-137 294L-139 298L-141 297L-143 301L-143 305L-145 305L-148 307L-149 309L-153 310L-154 312L-157 315L-159 315L-162 316L-165 317L-168 318L-169 320L-174 324L-181 326L-185 329L-189 329L-192 331L-195 332L-199 333L-201 334L-203 336L-205 336L-210 336L-211 333L-211 331L-213 326L-214 324L-214 321L-213 318L-214 316L-215 314L-218 311L-221 307L-222 302L-225 299L-227 298L-230 293L-231 290L-231 287L-234 281L-236 279L-238 278L-240 275L-241 271L-242 270L-244 266L-247 262L-249 258L-251 255L-250 251L-252 253L-253 257L-254 259L-257 259L-259 256L-262 249L-261 255L-258 260L-254 268L-252 271L-251 274L-247 280L-248 284L-242 289L-240 295L-240 301L-238 307L-236 308L-234 310L-231 316L-230 320L-227 322L-221 327L-218 330L-216 333L-214 334L-212 336L-211 337L-214 340L-212 342L-210 343L-209 345L-207 347L-200 345L-195 345L-191 343L-189 343L-187 342L-184 342L-181 341L-178 341L-176 339L-174 340L-174 343L-174 346L-175 347L-177 353L-179 358L-182 364L-186 371L-190 376L-195 383L-200 387L-207 391L-212 395L-217 401L-218 403L-222 406L-223 408L-226 412L-227 414L-228 417L-230 418L-232 424L-232 427L-229 429L-230 433L-230 436L-229 439L-227 444L-225 445L-224 447L-224 452L-224 456L-224 464L-223 466L-224 470L-226 473L-229 476L-233 478L-239 480L-244 486L-246 487L-249 490L-251 491L-251 495L-249 499L-248 502L-247 508L-248 510L-248 513L-250 515L-254 517L-259 520L-261 522L-261 524L-260 527L-261 531L-262 535L-263 538L-266 541L-269 544L-271 547L-273 551L-279 557L-282 560L-286 563L-290 565L-293 565L-296 566L-299 567L-304 566L-307 566L-313 568L-318 569L-320 571L-325 570L-328 567L-329 563L-331 559L-329 558L-329 554L-332 549L-335 544L-338 537L-342 533L-343 529L-344 524L-346 520L-347 512L-347 506L-348 503L-350 501L-352 497L-355 491L-356 488L-359 483L-360 479L-360 476L-360 472L-358 467L-356 461L-355 459L-352 456L-351 453L-350 450L-351 447L-352 445L-353 442L-354 440L-353 437L-354 432L-355 429L-357 426L-358 424L-359 420L-363 415L-368 410L-371 406L-374 401L-372 398L-371 395L-370 391L-370 385L-369 382L-371 379L-373 378L-374 376L-375 374L-380 375L-384 376L-387 376L-390 373L-391 370L-395 367L-398 367L-402 367L-406 367L-410 368L-417 371L-420 373L-424 374L-429 373L-434 372L-437 372L-443 373L-446 374L-451 376L-458 373L-462 370L-466 367L-469 364L-474 362L-476 359L-477 358L-478 354L-480 351L-481 349L-484 348L-484 346L-486 344L-489 342L-492 340L-493 338L-495 334L-494 331L-496 328L-498 326L-496 325L-494 322L-493 319L-493 316L-492 314L-491 309L-492 304L-492 302L-492 299L-493 297L-496 295L-495 290L-493 289L-492 286L-490 281L-488 278L-486 277L-485 274L-485 271L-483 268L-480 266L-477 260L-475 258L-470 258L-467 254L-464 253L-460 248L-461 241L-460 237L-459 234L-456 230L-451 227L-448 225L-445 219L-443 215L-440 215L-437 218L-432 217L-427 219L-421 216L-416 215L-413 212L-408 210L-400 209L-392 209L-390 210L-386 207L-381 207L-379 209L-375 208L-370 206L-367 207L-367 210L-363 208L-365 212L-365 214L-363 216L-364 221L-367 224L-366 227L-364 227L-363 229L-361 230L-355 232L-353 232L-349 233L-343 235L-341 240L-337 241L-330 244L-325 246L-323 245L-320 242L-322 238L-320 235L-317 233L-313 232L-307 233L-305 236L-302 237L-298 237L-296 239L-290 239L-286 240L-281 242L-279 243L-275 241L-273 240L-269 239L-266 240L-264 243L-263 241L-259 242L-256 242L-253 241L-252 239L-251 236L-250 232L-248 226L-245 222L-246 217L-245 215L-246 212L-245 210L-247 211L-251 209L-255 213L-262 213L-266 210L-271 210L-272 212L-275 213L-280 210L-285 210L-288 204L-291 201L-289 196L-292 193L-286 187L-279 187L-277 182L-268 183L-263 179L-257 177L-249 177L-241 182L-234 184L-229 183L-225 184L-219 180L-218 178L-220 173L-222 171L-225 170L-227 168L-233 163L-238 160L-242 156L-239 155L-235 150L-237 147L-230 144L-235 144L-239 144L-242 146L-246 147L-250 149L-250 154L-248 155L-243 155L-244 157L-249 158L-255 162L-258 161L-257 158L-262 156L-257 152L-258 151L-265 149L-266 146L-270 147L-272 151L-275 156L-278 159L-280 167L-283 169L-285 174L-283 177L-282 180L-278 182L-279 183L-285 184L-287 186L-291 189L-292 186L-295 185L-298 184L-303 186L-300 189L-302 190L-305 190L-307 187L-307 192L-305 195L-307 196L-304 199L-302 201L-302 204L-306 203L-305 206L-308 206L-306 211L-309 212L-313 209L-315 204L-315 200L-317 197L-320 194L-321 192L-324 188L-324 185L-324 181L-323 179L-325 178L-326 176L-328 174L-333 172L-335 170L-340 168L-344 163L-345 160L-348 156L-349 159L-351 157L-351 155L-353 153L-357 155L-357 159L-357 161L-356 164L-351 167L-349 173L-344 178L-340 178L-339 179L-340 180L-336 183L-332 185L-328 188L-329 191L-331 188L-336 187L-337 191L-334 194L-335 197L-339 202L-341 203L-340 198L-341 193L-342 190L-344 189L-346 186L-349 185L-351 183L-354 182L-358 179L-362 175L-366 172L-367 165L-369 164L-373 162L-375 163L-378 166L-380 167L-384 170L-394 169L-400 171L-401 174L-401 178L-405 182L-411 184L-412 186L-415 189L-416 194L-415 198L-417 200L-418 204L-422 205L-425 210L-431 210L-436 210L-439 212L-440 214L-443 214L-445 212L-446 208L-450 208L-452 209L-455 208L-457 209L-456 204L-457 201L-459 200L-460 198L-460 194L-458 191L-457 189L-456 185L-457 183L-458 180L-457 174L-459 171L-453 166L-447 167L-441 167L-436 168L-432 168L-424 168L-422 164L-421 151L-426 144L-429 140L-436 138L-437 133L-431 131L-423 133L-424 125L-420 128L-409 122L-407 116L-403 115L-399 113L-397 111L-393 100L-386 96L-383 96L-382 95L-378 94L-377 96L-374 92L-375 89L-375 85L-377 80L-377 71L-376 69L-375 66L-371 66L-369 63L-365 61L-365 65L-367 68L-366 71L-364 72L-365 75L-370 80L-368 84L-368 88L-363 89L-363 92L-359 91L-356 89L-351 92L-348 94L-345 92L-338 88L-332 85L-327 87L-322 89L-321 85L-315 83L-316 76L-316 69L-313 64L-309 61L-305 67L-301 67L-300 60L-300 55L-302 56L-305 53L-305 48L-299 45L-293 44L-288 45L-283 45L-278 40L-283 35L-291 36L-300 40L-307 42L-310 37L-315 33L-313 24L-316 15L-314 9L-309 2L-298 -10L-295 -12L-296 -17L-302 -22L-310 -19L-315 -11L-314 -4L-322 4L-331 13L-334 27L-331 34L-326 39L-331 50L-336 52L-338 67L-340 75L-346 74L-349 81L-354 81L-356 73L-359 64L-363 51L-366 45L-376 56L-382 58L-388 53L-390 43L-392 21L-387 15L-375 6L-365 -5L-357 -21L-345 -44L-338 -54L-325 -70L-314 -76L-306 -76L-299 -87L-291 -87L-282 -90L-267 -79L-274 -75L-268 -67L-264 -72L-256 -63L-243 -60L-225 -46L-221 -40L-221 -32L-226 -25L-234 -22L-255 -31L-259 -30L-251 -21L-250 -4L-244 -1L-241 2L-240 -4L-243 -9L-240 -13L-228 -6L-224 -8L-228 -17L-217 -28L-212 -27L-208 -23L-205 -31L-209 -38L-207 -46L-210 -54L-197 -50L-194 -43L-200 -41L-200 -34L-196 -30L-189 -33L-188 -41L-178 -46L-162 -57L-158 -57L-163 -49L-157 -48L-154 -52L-145 -52L-138 -58L-132 -50L-127 -59L-132 -66L-129 -71L-116 -67L-109 -62L-92 -48L-89 -54L-94 -61L-94 -64L-99 -65L-98 -72L-100 -83L-100 -87L-92 -101L-89 -115L-85 -118L-73 -114L-72 -105L-76 -93L-73 -88L-72 -78L-73 -60L-68 -52L-70 -43L-79 -26L-73 -24L-72 -29L-66 -32L-65 -38L-61 -43L-64 -51L-62 -59L-67 -60L-68 -68L-64 -82L-70 -94L-62 -104L-63 -115L-61 -115L-58 -106L-60 -92L-55 -89L-57 -100L-49 -106L-39 -107L-31 -98L-35 -111L-35 -128L-27 -132L-16 -131L-6 -133L-9 -142L-4 -154L1 -154L11 -164L23 -166L25 -172L37 -173L41 -169L52 -179L60 -179L61 -188L66 -197L77 -206L85 -199L79 -194L89 -190L91 -180L95 -185L109 -185L119 -175L123 -168L122 -158L117 -152L104 -142L101 -137L107 -135L114 -131L118 -134L120 -123L122 -127L130 -130L145 -127L146 -119L166 -117L166 -130L176 -127L184 -127L191 -118L194 -108L191 -102L197 -90L204 -84L209 -99L216 -93L224 -97L233 -92L237 -96L245 -94L241 -108L247 -115L290 -105L294 -96L306 -85L326 -87L335 -85L339 -79L338 -69L344 -65L350 -68L359 -68L368 -66L377 -67L385 -55L391 -60L387 -68L389 -74L404 -70L414 -71L427 -65L434 -59ZM832 -61L829 -56L823 -60L819 -59L812 -65L816 -69L820 -75L825 -71L828 -68L829 -66L832 -61ZM434 -95L434 -85L429 -84L428 -88L434 -95ZM434 -95L439 -95L445 -91L445 -89L440 -85L434 -85L434 -95ZM856 -66L856 -53L862 -63L868 -54L866 -45L871 -37L876 -46L879 -57L880 -71L886 -70L893 -68L900 -62L900 -55L896 -48L900 -41L899 -36L890 -27L883 -25L878 -29L877 -23L872 -13L871 -8L866 -1L859 0L855 4L855 11L849 12L844 21L838 32L837 39L836 50L843 52L845 60L848 67L854 65L863 69L868 72L871 76L877 78L882 82L890 82L895 83L894 90L896 98L899 107L906 114L910 112L912 104L910 91L906 87L914 83L919 77L922 71L922 66L918 58L913 51L918 42L916 33L915 18L918 15L926 18L931 19L935 16L939 20L945 26L946 29L955 30L955 38L956 50L961 51L964 57L971 52L975 41L978 37L982 45L988 57L993 68L992 73L998 78L1002 83L1010 85L1013 87L1014 94L1018 95L1020 98L1020 107L1017 110L1014 112L1006 115L1000 121L992 122L982 121L975 121L970 121L966 127L960 130L953 139L948 146L952 144L959 135L969 129L976 129L980 132L976 137L977 144L979 150L985 153L993 152L998 144L998 149L1001 152L995 156L985 160L980 163L975 168L971 167L971 162L979 156L972 156L966 157L967 159L962 162L957 165L952 167L950 171L949 175L950 179L952 177L953 178L950 181L944 182L939 182L935 184L942 183L944 184L937 186L934 186L933 192L930 196L928 195L927 193L928 196L929 200L927 202L925 207L926 203L923 200L923 195L922 198L923 202L920 201L923 203L923 208L925 211L926 217L923 221L918 223L915 226L912 226L910 228L909 230L904 234L902 237L899 240L899 244L899 248L901 252L903 256L905 264L905 268L904 273L900 273L899 271L898 270L895 265L893 261L892 259L893 256L892 253L888 248L886 247L882 250L878 247L875 246L870 246L866 246L862 246L860 247L861 248L862 252L860 251L858 253L854 252L851 249L847 250L843 249L840 249L836 251L832 255L827 257L825 259L824 262L824 265L824 268L825 270L823 274L822 278L822 285L821 287L822 290L824 293L825 297L828 300L829 303L831 306L836 307L838 309L842 308L845 307L849 306L852 305L855 303L856 301L856 296L860 294L865 292L870 293L872 292L873 296L871 299L870 302L870 305L869 309L867 307L867 312L866 314L866 317L864 319L864 320L865 321L868 320L871 320L873 321L877 320L880 320L882 320L884 320L886 321L888 323L890 323L891 325L891 328L890 330L889 332L889 335L889 338L888 340L887 342L888 344L890 347L891 349L894 351L895 353L897 354L899 355L901 354L903 353L906 352L908 351L910 351L913 352L915 352L916 354L918 355L921 355L924 352L926 351L927 346L930 344L933 343L937 343L940 340L942 339L945 337L947 339L947 340L944 342L945 344L945 347L943 349L945 353L948 349L946 348L946 344L952 342L951 340L953 338L955 342L958 342L961 345L966 346L971 346L973 348L977 348L980 347L985 345L991 345L987 347L989 349L993 349L996 352L997 356L999 355L1001 357L1004 358L1007 361L1007 364L1012 366L1013 368L1019 369L1023 368L1028 369L1034 371L1039 375L1039 377L1042 379L1045 387L1047 388L1047 391L1044 395L1045 397L1054 397L1054 402L1057 399L1063 401L1071 404L1073 406L1073 409L1078 407L1087 410L1094 410L1101 414L1107 419L1111 420L1115 421L1117 422L1118 428L1119 431L1117 439L1115 442L1108 449L1105 454L1102 458L1099 462L1100 471L1098 479L1098 482L1096 484L1095 490L1091 497L1090 502L1086 504L1085 508L1080 508L1072 510L1069 512L1064 513L1058 517L1054 523L1054 527L1054 529L1053 535L1052 537L1049 540L1044 550L1040 554L1037 557L1034 562L1031 566L1029 569L1024 572L1020 571L1018 572L1014 569L1010 570L1007 566L1007 569L1013 574L1012 578L1015 581L1015 584L1011 591L1004 595L994 596L989 595L990 599L989 603L990 607L987 609L982 610L978 607L976 609L977 615L980 617L982 615L984 618L979 620L976 624L975 631L974 635L969 635L966 638L964 643L969 648L973 650L972 656L966 660L963 668L959 671L957 675L958 683L962 687L955 687L953 688L949 691L948 699L941 696L935 691L929 686L928 681L929 677L927 672L926 660L928 653L933 648L926 646L931 640L932 628L938 631L940 617L937 616L935 624L932 623L934 614L935 602L938 598L936 592L936 585L941 576L944 566L946 558L945 550L946 545L946 538L949 532L949 522L951 511L952 500L952 491L951 484L946 481L946 479L937 474L928 469L924 466L923 462L919 454L915 445L910 436L908 434L907 430L903 427L900 425L901 423L899 419L900 415L904 412L907 409L906 407L904 409L901 407L901 401L904 398L906 394L908 392L911 390L912 388L912 385L913 384L915 383L917 380L919 378L917 377L918 374L917 370L918 365L916 362L914 361L913 358L914 357L912 355L910 354L907 356L905 357L903 358L906 360L904 362L901 362L901 359L898 360L898 358L894 357L892 358L889 356L889 353L887 352L885 351L883 349L882 351L880 350L878 348L879 345L877 342L875 340L874 338L872 337L869 335L870 333L868 334L866 334L862 332L859 332L856 330L853 330L851 329L848 327L843 322L840 320L836 319L834 319L830 321L828 321L824 320L821 319L816 317L813 316L807 314L803 312L802 310L800 310L795 308L793 306L788 303L785 300L784 298L785 296L786 293L785 290L784 288L783 286L779 281L774 277L772 273L768 271L767 267L765 266L762 263L761 259L759 259L756 256L754 253L751 248L749 243L746 239L742 238L741 240L742 243L742 247L744 249L747 253L749 254L749 256L751 260L753 261L754 263L757 266L758 271L759 273L761 275L761 278L763 278L765 280L767 283L765 286L763 282L760 280L756 277L754 276L754 272L753 269L751 267L748 265L746 264L743 263L740 260L744 258L745 255L741 252L738 250L736 247L735 243L732 239L731 234L730 231L727 228L724 227L721 225L720 223L715 223L713 219L709 213L705 205L703 201L699 196L699 191L696 188L697 183L697 177L696 173L697 166L699 154L698 145L696 139L695 136L702 137L705 144L706 142L705 136L704 130L694 123L690 120L682 117L679 110L680 106L674 102L673 96L667 90L667 86L665 83L661 80L659 73L653 66L651 57L646 57L639 57L633 54L623 45L619 43L610 39L604 40L595 36L589 32L584 34L585 40L582 41L577 43L573 46L567 48L567 43L569 33L574 30L573 28L567 33L563 40L557 46L560 51L556 57L550 61L546 64L545 68L537 72L536 76L530 80L527 79L523 81L518 84L514 87L506 89L510 84L515 81L520 77L526 76L528 72L535 67L536 65L539 62L540 56L542 50L537 53L535 51L533 55L530 50L528 53L527 49L522 53L519 53L519 47L519 44L516 40L510 42L506 38L503 35L503 30L499 26L501 20L505 14L507 9L511 8L514 10L518 5L521 6L525 3L524 -2L521 -4L525 -9L522 -8L517 -6L515 -4L512 -6L505 -5L498 -7L496 -12L490 -19L497 -23L507 -29L511 -29L510 -23L520 -24L517 -31L511 -36L507 -42L503 -47L496 -51L499 -58L507 -58L513 -64L514 -71L519 -77L524 -79L533 -85L537 -84L544 -92L552 -89L555 -83L557 -85L565 -85L565 -81L572 -79L577 -80L587 -76L596 -74L599 -73L606 -75L613 -71L618 -69L627 -66L634 -59L639 -58L643 -64L649 -68L656 -66L663 -72L671 -76L674 -70L678 -73L679 -80L682 -78L690 -66L696 -75L697 -65L703 -67L704 -71L710 -70L717 -64L728 -60L735 -57L739 -58L746 -52L739 -45L748 -43L760 -44L764 -46L769 -39L775 -45L770 -50L773 -55L779 -55L782 -57L786 -54L791 -47L796 -48L804 -42L812 -44L819 -44L818 -52L822 -54L830 -50L830 -38L833 -48L836 -47L839 -60L833 -69L828 -74L828 -90L834 -101L840 -98L845 -92L851 -75L847 -69L856 -66ZM744 -119L742 -112L753 -117L759 -109L765 -117L769 -112L773 -97L775 -103L772 -119L776 -121L781 -119L786 -112L789 -97L790 -87L798 -80L807 -73L806 -67L798 -66L801 -61L800 -56L791 -58L783 -62L778 -61L769 -56L755 -54L749 -53L746 -59L740 -63L735 -62L730 -72L733 -74L740 -76L747 -76L753 -78L744 -81L734 -80L727 -80L724 -86L735 -91L728 -91L720 -95L724 -107L727 -113L740 -123L744 -119ZM875 -120L878 -110L883 -123L895 -130L903 -113L902 -103L911 -107L916 -114L926 -106L933 -98L934 -92L942 -95L947 -86L959 -80L963 -75L967 -62L958 -56L970 -47L977 -45L984 -33L991 -33L990 -24L982 -11L976 -16L968 -27L962 -25L962 -19L967 -12L973 -7L975 -4L978 6L976 14L970 11L959 3L965 12L970 18L971 21L958 17L948 11L942 6L944 3L937 -2L930 -7L930 -4L916 -2L912 -6L916 -14L924 -15L934 -16L933 -20L934 -26L940 -38L939 -43L937 -47L930 -54L920 -58L923 -61L918 -70L914 -70L911 -75L908 -71L900 -69L882 -72L872 -76L865 -79L861 -84L866 -90L859 -90L858 -105L861 -120L866 -126L878 -131L875 -120ZM810 -131L815 -128L824 -130L825 -125L821 -117L828 -111L827 -97L819 -91L815 -92L811 -98L800 -110L800 -115L809 -113L804 -123L810 -131ZM715 -93L702 -86L700 -92L689 -100L691 -105L694 -118L698 -129L694 -139L710 -142L716 -138L729 -137L733 -132L738 -125L732 -121L721 -110L715 -99L715 -93ZM1155 -380L1185 -349L1176 -335L1158 -333L1133 -330L1135 -324L1152 -327L1166 -316L1175 -326L1179 -314L1174 -295L1186 -307L1209 -320L1223 -313L1225 -300L1206 -278L1204 -272L1188 -267L1199 -266L1194 -246L1190 -230L1190 -205L1196 -191L1189 -190L1181 -183L1189 -173L1191 -156L1186 -155L1192 -139L1181 -138L1187 -131L1185 -125L1178 -123L1172 -123L1178 -112L1178 -105L1169 -111L1166 -107L1172 -103L1179 -94L1180 -82L1172 -79L1168 -85L1163 -93L1164 -83L1159 -76L1171 -75L1178 -75L1165 -63L1152 -52L1138 -48L1133 -48L1128 -43L1122 -30L1112 -22L1108 -22L1102 -19L1095 -16L1091 -9L1091 -1L1089 6L1081 14L1083 22L1081 30L1078 39L1072 40L1065 32L1055 32L1051 27L1048 17L1039 4L1037 -3L1036 -13L1030 -23L1032 -32L1028 -36L1033 -51L1040 -56L1042 -61L1043 -72L1038 -67L1035 -65L1031 -63L1025 -68L1025 -77L1027 -84L1031 -85L1041 -81L1033 -90L1028 -95L1024 -93L1020 -97L1025 -111L1022 -117L1018 -128L1013 -147L1007 -154L1007 -161L994 -173L984 -174L971 -173L960 -172L954 -178L946 -191L959 -198L968 -199L948 -205L937 -214L938 -223L956 -234L973 -246L975 -256L962 -265L966 -277L983 -297L989 -301L988 -315L999 -324L1013 -329L1028 -330L1033 -319L1045 -338L1057 -325L1063 -322L1073 -312L1062 -330L1062 -345L1078 -368L1095 -366L1101 -381L1118 -385L1155 -380Z"/></g></g><text class="rg sea" x="470" y="330" text-anchor="middle">太平洋</text><text class="rg hide-s" x="150" y="120" text-anchor="middle">亞洲</text><text class="rg hide-s" x="840" y="80" text-anchor="middle">北美</text><path class="arc" id="ra0" pathLength="1" d="M183.9 204.7Q443.1 23.5 702.3 128.3"/><path class="arc" id="ra1" pathLength="1" d="M243.8 215.8Q473.0 34.9 702.3 128.3"/><path class="arc" id="ra2" pathLength="1" d="M123.4 288.1Q412.8 8.2 702.3 128.3"/><path class="arc" id="ra3" pathLength="1" d="M74.6 389.8Q388.4 -7.7 702.3 128.3"/><path class="arc" id="ra4" pathLength="1" d="M157.9 241.0Q430.1 16.0 702.3 128.3"/><path class="on2" id="re0" pathLength="1" d="M702.3 128.3Q805.5 94.7 908.6 166.9"/><path class="on2" id="re1" pathLength="1" d="M702.3 128.3Q818.1 80.6 933.9 185.6"/><path class="coast" d="M702.3 128.3L706.0 140.2L705.6 203.5L725.3 225.2"/><g class="lights"><circle r="2.6"><animateMotion dur="5s" begin="0.0s" repeatCount="indefinite" rotate="auto"><mpath href="#ra0"/></animateMotion></circle><circle r="2.6"><animateMotion dur="5s" begin="1.2s" repeatCount="indefinite" rotate="auto"><mpath href="#ra1"/></animateMotion></circle><circle r="2.6"><animateMotion dur="5s" begin="2.5s" repeatCount="indefinite" rotate="auto"><mpath href="#ra2"/></animateMotion></circle><circle r="2.6"><animateMotion dur="5s" begin="3.8s" repeatCount="indefinite" rotate="auto"><mpath href="#ra3"/></animateMotion></circle><circle r="2.6"><animateMotion dur="5s" begin="3.1s" repeatCount="indefinite" rotate="auto"><mpath href="#ra4"/></animateMotion></circle><circle r="2.2"><animateMotion dur="3.6s" begin="0.8s" repeatCount="indefinite"><mpath href="#re0"/></animateMotion></circle><circle r="2.2"><animateMotion dur="3.6s" begin="2.6s" repeatCount="indefinite"><mpath href="#re1"/></animateMotion></circle></g><circle cx="183.9" cy="204.7" r="3.2"/><text x="173.9" y="198.7" text-anchor="end">首爾</text><circle cx="243.8" cy="215.8" r="3.2"/><text x="253.8" y="229.8">東京</text><circle cx="157.9" cy="241.0" r="3.2"/><text x="147.9" y="246.0" text-anchor="end">上海</text><circle cx="117.9" cy="281.0" r="3.2"/><text x="107.9" y="284.0" text-anchor="end">深圳</text><circle cx="123.4" cy="288.1" r="3.2"/><text x="133.4" y="302.1">香港</text><circle cx="74.6" cy="389.8" r="3.2"/><text x="84.6" y="393.8">新加坡</text><circle class="ring" cx="702.3" cy="128.3" r="6"/><circle class="ring r2" cx="702.3" cy="128.3" r="6"/><circle class="v" cx="702.3" cy="128.3" r="5.5"/><text class="v" x="688.3" y="156.3" text-anchor="end">溫哥華</text><g class="late"><circle cx="706.0" cy="140.2" r="3.2"/><text x="716.0" y="145.2">西雅圖</text><circle cx="705.6" cy="203.5" r="3.2"/><text x="715.6" y="207.5">三藩市</text><circle cx="725.3" cy="225.2" r="3.2"/><text x="735.3" y="230.2">洛杉磯</text><circle cx="908.6" cy="166.9" r="3.2"/><text x="900.6" y="156.9" text-anchor="end">多倫多</text><circle cx="933.9" cy="185.6" r="3.2"/><text x="927.9" y="205.6">紐約</text></g></svg></div>
+  <div class="gate-pts">
+    <div class="gp rev" style="--d:0s"><b>01</b><h4>多元文化與消費基礎</h4><p>溫哥華擁有多元包容的文化環境，當地消費者對亞洲品牌及產品具有較高的認知度與接受度，有利於企業獲取首批客戶，建立初期市場基礎。</p></div>
+    <div class="gp rev" style="--d:.1s"><b>02</b><h4>成熟的貿易基礎設施</h4><p>便捷的跨太平洋直達海運航線，以及擁有豐富亞洲商品進口經驗的本地服務商，為企業進入北美市場提供良好的貿易與物流基礎。</p></div>
+    <div class="gp rev" style="--d:.2s"><b>03</b><h4>理想的市場驗證環境</h4><p>企業可以在溫哥華進行產品測試、驗證市場需求並優化商業模式，在進行規模化投入之前，積累本地經營經驗，降低市場拓展風險。</p></div>
+    <div class="gp rev" style="--d:.3s"><b>04</b><h4>輻射北美的策略支點</h4><p>溫哥華毗鄰西雅圖，具備拓展美國西岸市場的區位優勢，並可作為進一步佈局加州、多倫多及紐約等北美核心市場的業務起點。</p></div>
+    <div class="gp rev" style="--d:.4s"><b>05</b><h4>本地商業資源網絡</h4><p>依託我們在溫哥華的本地商業資源與合作網絡，協助企業聯繫零售渠道、採購商、媒體及經銷商等關鍵合作夥伴。</p></div>
+  </div>
+</div></section>
+
+<!-- ── PHOTO STRIP ── -->
+<section class="marq" id="marquee2" aria-hidden="true"><div class="row" id="row3"></div></section>
+
+<!-- ── JOURNAL ── -->
+<section class="sec journal" id="journal">
+  <div class="jhead rev">
+    <div><div class="eyebrow">市場洞察</div><h2>北美市場的<em>觀察與分析</em></h2><p class="jnote">文章目前以英文提供。</p></div>
+    <a class="jall" href="journal.html" lang="en">瀏覽全部文章（英文）→</a>
+  </div>
+  <!-- /HOME-BRAND-ANALYSES -->
+  <!-- HOME-JOURNAL -->
+  <a class="feat rev" href="article-canada-in-asia-conference-2027.html">
+    <div class="feat-img" style="background-image:url('assets/art-ciac-2027-singapore-hero.jpg')"></div>
+    <div>
+      <span class="tag">Latest · Market Access · Policy · November 2026</span>
+      <h3>Canada-in-Asia Conference 2027: What APF Canada&#x27;s Singapore Meeting Means for Asian Brands</h3>
+      <p>On 3–4 March 2027 the Asia Pacific Foundation of Canada brings its flagship conference back to Singapore. What is on, what it costs, and whether it is worth a seat for an Asian brand looking at Canada.</p>
+      <div class="meta">Read article →</div>
+    </div>
+  </a>
+  <div class="jcards">
+    <a class="jcard rev" href="article-canada-asia-trade-pivot.html">
+      <div class="ci" style="background-image:url('assets/art-trade-hero.jpg')"></div>
+      <span class="tag">Market Access · Policy</span>
+      <h4>Canada Is Looking to Asia: What the Trade Pivot Means for Your Brand</h4>
+      <p>US tariffs pushed Ottawa to chase new partners — Japan, Korea, China, ASEAN. What that does and doesn&#x27;t mean for an Asian brand deciding whether Canada is worth it now.</p>
+      <div class="meta">November 2026</div>
+    </a>
+    <a class="jcard rev" href="article-apf-canada-asia-missions.html">
+      <div class="ci" style="background-image:url('assets/art-apf-canada-asia-missions-hero.jpg')"></div>
+      <span class="tag">Market Access · Policy</span>
+      <h4>Canada&#x27;s Business Missions to Asia: What APF Canada&#x27;s Programs Mean for Asian Brands</h4>
+      <p>The Asia Pacific Foundation of Canada keeps sending delegations across the Pacific — Singapore, the Philippines, India, Taiwan. Who they bring together, and how an Asian brand can use that network.</p>
+      <div class="meta">November 2026</div>
+    </a>
+    <a class="jcard rev" href="article-importing-asian-food-canada.html">
+      <div class="ci" style="background-image:url('assets/art-food-hero.jpg')"></div>
+      <span class="tag">Market Access</span>
+      <h4>Importing Asian food into Canada</h4>
+      <p>Almost every food importer needs a Safe Food for Canadians licence before the container lands. What the CFIA expects, why bilingual labels aren&#x27;t optional, and where timelines slip.</p>
+      <div class="meta">November 2026</div>
+    </a>
+  </div>
+<!-- /HOME-JOURNAL -->
+</section>
+
+<!-- ── CONTACT ── -->
+<section class="sec contact" id="contact">
+  <div class="contact-grid">
+    <div class="contact-intro rev">
+      <div class="eyebrow">聯絡我們</div>
+      <h2>與我們分享<em>您的品牌</em></h2>
+      <p>請告訴我們您的品牌，以及您在北美的發展計劃。我們會在兩個工作天內回覆。</p>
+      <div class="book">
+        <p>想先直接溝通？歡迎預約 30 分鐘的視像會議。</p>
+        <a class="btn btn-gold" id="book-btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2J94ev0L-PRfU7tNhM4alFa1rrXssvXVyzr_FBJ26pSX5i_rAtwnDbvQcnsqzuUGGq9UBYdpY6" target="_blank" rel="noopener">預約諮詢</a>
+        <span id="book-wrap" hidden><span id="book-g"></span></span>
+      </div>
+      <div class="contact-offices">
+        <div>
+          <div class="contact-office-label">溫哥華總部</div>
+          <p class="contact-office-address">
+            加拿大卑詩省溫哥華<br>
+            <a href="mailto:hello@lunalune.ca">hello@lunalune.ca</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <form class="form liquid-glass rev" name="inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks-zh-hant.html">
+      <input type="hidden" name="form-name" value="inquiry"/>
+      <p class="hp"><label>如果您是真人，請勿填寫此欄： <input name="bot-field"/></label></p>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="name">姓名</label>
+          <input class="form-input" id="name" name="name" type="text" placeholder="陳小姐" required/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="brand">品牌／公司</label>
+          <input class="form-input" id="brand" name="brand" type="text" placeholder="您的品牌名稱" required/>
+        </div>
+      </div>
+      <div class="form-row" style="margin-top:20px">
+        <div class="form-group">
+          <label class="form-label" for="email">電郵</label>
+          <input class="form-input" id="email" name="email" type="email" placeholder="you@brand.com" required/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="origin">品牌所在地</label>
+          <select class="form-select" id="origin" name="origin">
+            <option value="" disabled selected>請選擇</option>
+            <option value="South Korea">韓國</option>
+            <option value="Japan">日本</option>
+            <option value="China">中國內地</option>
+            <option value="Hong Kong">香港</option>
+            <option value="Singapore">新加坡</option>
+            <option value="Vietnam">越南</option>
+            <option value="Taiwan">台灣</option>
+            <option value="Other">其他</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group" style="margin-top:20px">
+        <label class="form-label" for="goal">您希望了解哪項服務？</label>
+        <select class="form-select" id="goal" name="goal">
+          <option value="" disabled selected>請選擇</option>
+          <option value="Brand strategy &amp; positioning">品牌策略與定位</option>
+          <option value="Market-entry strategy">市場進入規劃</option>
+          <option value="Brand localization">品牌本地化</option>
+          <option value="Launch &amp; execution support">業務啟動與執行支援</option>
+          <option value="Market Readiness Scorecard">商業可行性評估</option>
+          <option value="Not sure yet — let's talk">尚未確定，希望先溝通</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="message">您的需求</label>
+        <textarea class="form-textarea" id="message" name="message" placeholder="您的品牌與產品、希望進入的北美市場，以及需要協助的事項…"></textarea>
+      </div>
+      <button class="form-submit" type="submit">提交查詢</button>
+      <p class="form-note" id="form-note">我們會在兩個工作天內回覆。您的資料絕不會向第三方披露。</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="foot">
+    <div><div class="big">讓品牌的北美之旅，從一次對話開始。</div><a class="btn btn-gold book-open" style="margin-top:22px" href="#contact">預約諮詢</a></div>
+    <div class="meta">LunaLune — Asia Brands · Global Reach<br>加拿大溫哥華 · hello@lunalune.ca<br><a href="company-zh-hant.html" style="color:inherit">公司簡介</a> · © 2026 LunaLune</div>
+  </div>
+</footer>
+</div>
+
+<script>
+  const Q=new URLSearchParams(location.search), SHOW=Q.has('show')||Q.has('cap'), GO=Q.get('go');
+  const LD=window.__LD||0;
+  // mobile menu
+  (function(){const b=document.getElementById('burger'),m=document.getElementById('mmenu'),c=document.getElementById('mclose');
+    if(!b)return; const open=()=>m.classList.add('open'),close=()=>m.classList.remove('open');
+    b.onclick=open; c.onclick=close; m.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));})();
+  if(Q.has('cap')){const st=document.createElement('style');st.textContent='.hero{height:720px}.card-sec{height:auto;margin-bottom:24px}.card{position:static!important;transform:none!important}';document.head.appendChild(st);}
+
+  /* hero heading char animation (line 2 = champagne) */
+  (function(){
+    const el=document.getElementById('heading'); const lines=el.dataset.text.split('\n'); const cd=30, base=200+LD;
+    lines.forEach((line,li)=>{const d=document.createElement('span');d.className='ln'+(li===1?' two':'');
+      [...line].forEach((ch,ci)=>{const s=document.createElement('span');s.textContent=ch===' '?' ':ch;
+        const delay=base+(li*line.length*cd)+(ci*cd);
+        if(SHOW){s.style.opacity='1';s.style.transform='none';} else setTimeout(()=>{s.style.opacity='1';s.style.transform='translateX(0)';},delay);
+        d.appendChild(s);});
+      el.appendChild(d);});
+  })();
+
+  document.querySelectorAll('.fadein').forEach(el=>{el.style.transitionDuration=(el.dataset.dur||1000)+'ms';
+    if(SHOW) el.classList.add('show'); else setTimeout(()=>el.classList.add('show'), (+el.dataset.delay||0)+LD);});
+
+  if(SHOW){document.querySelectorAll('.rev').forEach(el=>el.classList.add('in'));}
+  else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+    document.querySelectorAll('.rev:not(.r-clip)').forEach(el=>io.observe(el));
+    const rc=[...document.querySelectorAll('.rev.r-clip')];
+    const chk=()=>{for(let i=rc.length;i--;){const b=rc[i].getBoundingClientRect();if(b.top<innerHeight*.9&&b.bottom>0){rc[i].classList.add('in');rc.splice(i,1);}}if(!rc.length)removeEventListener('scroll',chk);};
+    addEventListener('scroll',chk,{passive:true});addEventListener('load',chk);addEventListener('resize',chk);chk();}
+
+  const imgs=['assets/scene-tokyo.jpg','assets/food1.jpg','assets/about-flagship.jpg','assets/beauty3.jpg','assets/scene-hk.jpg','assets/life2.jpg','assets/feat-tea.jpg','assets/scene-seoul.jpg','assets/beauty1.jpg','assets/city1.jpg','assets/life1.jpg','assets/scene-vancouver.jpg','assets/food2.jpg','assets/feat-cosme.jpg'];
+  const fill=(row,arr)=>row.innerHTML=arr.concat(arr,arr).map(u=>`<img class="tile" loading="lazy" src="${u}" alt="" aria-hidden="true">`).join('');
+  fill(document.getElementById('row1'),imgs.slice(0,8)); fill(document.getElementById('row2'),imgs.slice(8));
+  const marq=document.getElementById('marquee'),row1=document.getElementById('row1'),row2=document.getElementById('row2');
+  const ms=()=>{const off=(scrollY-marq.offsetTop+innerHeight)*0.25; row1.style.transform=`translateX(${off-200}px)`; row2.style.transform=`translateX(${-(off-200)}px)`;};
+  addEventListener('scroll',ms,{passive:true}); ms();
+
+  (function(){const cards=[...document.querySelectorAll('.focus .card')],secs=[...document.querySelectorAll('.focus .card-sec')],total=cards.length;
+    const sc=()=>cards.forEach((c,i)=>{const t=1-(total-1-i)*0.04,next=secs[i+1];let s=1;
+      if(next){const nt=next.getBoundingClientRect().top,start=innerHeight,end=96+i*24;const p=Math.max(0,Math.min(1,(start-nt)/(start-end)));s=1-p*(1-t);}c.style.transform=`scale(${s})`;});
+    addEventListener('scroll',sc,{passive:true}); sc();})();
+
+  if(GO){requestAnimationFrame(()=>{const el=document.getElementById(GO);if(el){el.scrollIntoView();dispatchEvent(new Event('scroll'));}});}
+
+
+  /* motion: headings, timeline, quote, parallax, strips, hero, map, count-up, tilt, progress */
+  (function(){
+    const still=SHOW||matchMedia('(prefers-reduced-motion:reduce)').matches;
+    if(SHOW)document.documentElement.classList.add('still');
+    document.querySelectorAll('h2').forEach(h=>{if(!h.closest('.rev'))return;let i=0;
+      const wrap=node=>[...node.childNodes].forEach(n=>{
+        if(n.nodeType===3){const f=document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(' '));return;}
+            const o=document.createElement('span'),c=document.createElement('span');o.className='w';c.textContent=t;c.style.setProperty('--i',i++);o.appendChild(c);f.appendChild(o);});
+          n.replaceWith(f);}
+        else if(n.nodeType===1&&n.tagName!=='BR')wrap(n);});
+      wrap(h);});
+    const hl=document.getElementById('hl');let hw=[];
+    if(hl){const ws=hl.textContent.trim().split('|');hl.textContent='';
+      ws.forEach((t,k)=>{const sp=document.createElement('span');if(t[0]==='*'){t=t.slice(1);sp.className='g';}sp.textContent=t;hl.appendChild(sp);});
+      hw=[...hl.querySelectorAll('span')];}
+    const r3=document.getElementById('row3');
+    if(r3){const a=['assets/food3.jpg','assets/journal-3.jpg','assets/journal-4.jpg','assets/life1.jpg','assets/about-shop.jpg','assets/beauty3.jpg','assets/scene-tokyo.jpg','assets/feat-tea.jpg'];
+      r3.innerHTML=a.concat(a,a).map(u=>`<img class="tile" loading="lazy" src="${u}" alt="" aria-hidden="true">`).join('');}
+    const tl=document.getElementById('tl'),line=tl&&tl.querySelector('.tl-line'),fill=line&&line.querySelector('i'),steps=tl?[...tl.querySelectorAll('.tl-step')]:[];
+    const lay=()=>{if(!tl)return;const t=tl.getBoundingClientRect().top,a=steps[0].querySelector('.tl-node').getBoundingClientRect(),b=steps[steps.length-1].querySelector('.tl-node').getBoundingClientRect();
+      line.style.top=(a.top-t+a.height/2)+'px';line.style.height=(b.top-a.top)+'px';};
+    lay();addEventListener('load',lay);addEventListener('resize',lay);
+    const route=document.getElementById('route');
+    if(still){if(route)route.style.setProperty('--p',1);if(fill)fill.style.height='100%';steps.forEach(x=>x.classList.add('hit'));hw.forEach(x=>x.classList.add('on'));return;}
+    const prog=document.getElementById('prog'),pars=[...document.querySelectorAll('[data-par]')],sx=[...document.querySelectorAll('[data-sx]')];
+    const hb=document.querySelector('.hero-body'),hbg=document.querySelector('.hero-bg'),m2=document.getElementById('marquee2');
+    const cl=(v)=>Math.max(0,Math.min(1,v));
+    const f=()=>{const y=scrollY,vh=innerHeight,dh=document.documentElement.scrollHeight-vh;
+      prog.style.width=(dh>0?y/dh*100:0)+'%';
+      pars.forEach(el=>{const r=el.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;el.style.transform='translateY('+((r.top+r.height/2-vh/2)*-(+el.dataset.par))+'px)';});
+      sx.forEach(el=>{const r=el.parentNode.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;el.style.transform='translateX('+((vh-r.top)*(+el.dataset.sx))+'px)';});
+      if(hb&&y<vh){hb.style.transform='translateY('+(y*.28)+'px)';hb.style.opacity=Math.max(0,1-y/(vh*.7));hbg.style.transform='scale('+(1+y/3500)+')';}
+      if(tl){const r=line.getBoundingClientRect(),mark=vh*.62;fill.style.height=(cl((mark-r.top)/r.height)*100)+'%';
+        steps.forEach(x=>{const n=x.querySelector('.tl-node').getBoundingClientRect();x.classList.toggle('hit',n.top+n.height/2<mark);});}
+      if(hw.length){const r=hl.getBoundingClientRect(),k=Math.round(cl((vh*.82-r.top)/(r.height+vh*.3))*hw.length);hw.forEach((x,j)=>x.classList.toggle('on',j<k));}
+      if(route){const r=route.getBoundingClientRect();route.style.setProperty('--p',cl((vh*.95-r.top)/(vh*.65)).toFixed(3));}
+      if(m2&&r3){const r=m2.getBoundingClientRect();if(r.bottom>-200&&r.top<vh+200)r3.style.transform='translateX('+(-(vh-r.top)*.3)+'px)';}};
+    addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();
+    const sn=document.getElementById('stat-n');
+    if(sn&&'IntersectionObserver' in window){sn.textContent='0.0';
+      new IntersectionObserver((es,o)=>es.forEach(e=>{if(!e.isIntersecting)return;o.disconnect();const to=+sn.dataset.to,t0=performance.now();
+        (function tick(t){const p=Math.min(1,(t-t0)/1400);sn.textContent=(to*(1-Math.pow(1-p,3))).toFixed(1);if(p<1)requestAnimationFrame(tick);})(t0);}),{threshold:.6}).observe(sn);}
+    if(matchMedia('(hover:hover)').matches)document.querySelectorAll('.tilt').forEach(c=>{
+      c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,yy=(e.clientY-r.top)/r.height-.5;
+        c.style.transition='transform .12s';c.style.transform='perspective(800px) rotateY('+(x*7)+'deg) rotateX('+(-yy*7)+'deg) translateY(-6px)';});
+      c.addEventListener('mouseleave',()=>{c.style.transition='transform .6s ease';c.style.transform='';});});
+  })();
+
+  /* booking button: our button opens Google Calendar's booking pop-up; plain link is the fallback */
+  (function(){const btn=document.getElementById('book-btn'),tgt=document.getElementById('book-g');if(!btn)return;let tries=0;
+    addEventListener('load',function go(){
+      if(window.calendar&&calendar.schedulingButton){
+        calendar.schedulingButton.load({url:btn.href+'?gv=true',color:'#0D1F3C',label:'Book a meeting',target:tgt});
+        [btn,...document.querySelectorAll('.book-open')].forEach(b=>b.addEventListener('click',e=>{const g=document.querySelector('#book-wrap button');if(g){e.preventDefault();g.click();}}));
+      } else if(tries++<25){setTimeout(go,150);}
+    });})();
+
+  /* inquiry form — confirmation after Netlify redirect */
+  if(Q.has('sent')){const f=document.querySelector('form[name="inquiry"]');
+    if(f){const note=document.getElementById('form-note');
+      f.querySelectorAll('.form-row,.form-group,.form-submit').forEach(el=>el.style.display='none');
+      if(note){note.textContent='Thank you — your message is on its way. We’ll be in touch within two business days.';note.style.color='var(--champ)';note.style.fontSize='16px';note.style.marginTop='0';}
+      requestAnimationFrame(()=>document.getElementById('contact').scrollIntoView());}}
+</script>
+<script>
+/* opening animation, pinned hero, word fill, growing photo */
+(function(){
+  const root=document.documentElement, ld=document.getElementById('ld');
+  const still=window.__STILL;
+  if(LD&&ld){scrollTo(0,0);
+    const n=document.getElementById('ldn'),ring=ld.querySelector('circle'),t0=performance.now(),D=1650;
+    const end=()=>{ld.classList.add('done');root.classList.remove('ld-on');root.classList.add('ld-done');setTimeout(()=>ld.remove(),1200);};
+    (function tick(t){const p=Math.max(0,Math.min(1,(t-t0)/D)),e=1-Math.pow(1-p,3);
+      n.textContent=String(Math.round(e*100)).padStart(3,'0');ring.style.strokeDashoffset=1-e;
+      if(p<1)requestAnimationFrame(tick);else setTimeout(end,250);})(t0);
+    setTimeout(()=>{if(!ld.classList.contains('done'))end();},LD+600);}
+
+  const p=document.getElementById('stmt-t');let gold=false;
+  const add=w=>{const s=document.createElement('span');s.className='sw'+(gold?' g':'');s.textContent=w;p.appendChild(s);};
+  p.dataset.text.split(/([*|])/).forEach(part=>{if(part==='*'){gold=!gold;return;}if(part==='|'){p.appendChild(document.createElement('br'));return;}
+    part.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){p.appendChild(document.createTextNode(' '));return;}
+      if(/[\u3400-\u9fff]/.test(w))[...w].forEach(add);else add(w);});});
+  if(still)return;
+
+  const hero=document.querySelector('.hero'),hb=hero.querySelector('.hero-body'),cue=hero.querySelector('.cue'),
+    st=document.getElementById('stmt'),ws=[...p.querySelectorAll('.sw')],gf=document.querySelector('.grow-f');
+  const cl=v=>Math.max(0,Math.min(1,v));let tick=false;
+  function run(){tick=false;const vh=innerHeight,y=scrollY;
+    if(y>4)root.classList.add('scrolled');
+    const hp=cl(y/vh);
+    hb.style.transform=`translate3d(0,${-hp*110}px,0)`;hb.style.opacity=1-cl(hp*1.5);
+    if(cue)cue.style.opacity=1-cl(hp*4);
+    hero.style.setProperty('--hs',1+hp*.16);hero.style.setProperty('--dim',hp*.65);
+    const r=st.getBoundingClientRect(),pr=p.getBoundingClientRect(),sp=r.height>vh*1.2?cl((vh*.45-r.top)/(vh*.45+(r.height-vh)*.8)):cl((vh*.92-pr.top)/(vh*.42)),k=Math.round(sp*ws.length);
+    ws.forEach((w,i)=>w.classList.toggle('on',i<k));
+    const g=gf.getBoundingClientRect(),gp=cl((vh-g.top)/(vh*.95)),e=gp*gp*(3-2*gp);
+    gf.style.setProperty('--gy',(1-e)*7+'%');gf.style.setProperty('--gx',(1-e)*9+'%');
+    gf.style.setProperty('--gr',(1-e)*32+'px');gf.style.setProperty('--gs',1.22-e*.22);}
+  const on=()=>{if(!tick){tick=true;requestAnimationFrame(run);}};
+  addEventListener('scroll',on,{passive:true});addEventListener('resize',on);run();
+})();
+</script>
+</body>
+</html>

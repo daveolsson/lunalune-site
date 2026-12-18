@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>LunaLune — 公司简介</title>
+<meta name="robots" content="noindex"/>
+<link rel="icon" type="image/png" href="assets/favicon.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&family=Noto+Serif+SC:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--nv:#0D1F3C;--deep:#0A1526;--g:#C9A84C;--gt:#A8842F;--champ:#EBD285;--iv:#FAF8F2;--cream:#F4EFE3;--line:#E4DFD0;--k:#0A1526;--mut:#52607A;--serif:'Cormorant Garamond','Noto Serif SC','Songti SC',serif;--sans:'Jost','Noto Sans SC','PingFang SC',sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#DDD8CC;font-family:var(--sans);color:var(--k);padding:28px 16px;-webkit-font-smoothing:antialiased}
+  .page{width:794px;height:1123px;margin:0 auto;background:var(--iv);display:flex;flex-direction:column;box-shadow:0 30px 70px -30px rgba(13,31,60,.45);overflow:hidden}
+  .in{padding:40px 52px 0;flex:1;display:flex;flex-direction:column}
+  .head{display:flex;align-items:flex-end;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid var(--g)}
+  .head img{height:48px;display:block}
+  .head span{font-size:10px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gt)}
+  h1{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.16;color:var(--nv);margin-top:22px;text-wrap:balance;max-width:640px}
+  h1 em{color:var(--gt);font-style:normal}
+  .sub{font-size:13.5px;line-height:1.65;color:var(--mut);margin-top:12px;max-width:560px}
+  .k{font-size:10.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gt)}
+  h2{font-family:var(--serif);font-weight:500;font-size:18.5px;line-height:1.25;color:var(--nv);margin-top:5px}
+  p{font-size:12px;line-height:1.62;color:var(--mut)}
+  .two{display:grid;grid-template-columns:1.12fr 1fr;gap:16px;margin-top:26px}
+  .card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}
+  .card p{margin-top:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .chips span{font-size:11.5px;color:var(--nv);border:1px solid var(--line);border-radius:30px;padding:4px 11px;background:var(--iv)}
+  .navy{background:var(--nv);border-color:var(--nv)}
+  .navy .k{color:var(--champ)}.navy h2{color:var(--cream)}
+  .navy ul{list-style:none;margin-top:10px}
+  .navy li{position:relative;padding-left:16px;font-size:12px;line-height:1.5;color:#D6DDE8;margin-top:6px}
+  .navy li::before{content:'';position:absolute;left:0;top:.62em;width:7px;height:1px;background:var(--g)}
+  .sec{margin-top:26px}
+  .svc{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin-top:10px}
+  .s{display:grid;grid-template-columns:30px 1fr;padding:13px 0;border-top:1px solid var(--line)}
+  .s b{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:19px;color:var(--g);line-height:1.1}
+  .s h3{font-family:var(--serif);font-weight:500;font-size:15px;color:var(--nv);line-height:1.25}
+  .s p{margin-top:4px}
+  .note{margin-top:6px;padding:11px 16px;background:var(--cream);border-left:2px solid var(--g);border-radius:0 8px 8px 0;font-size:12px;line-height:1.55;color:var(--k)}
+  .note b{font-weight:500;color:var(--nv)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px;counter-reset:st}
+  .st{position:relative;border-top:2px solid var(--g);padding-top:9px;font-size:12px;line-height:1.4;color:var(--nv);font-weight:500;counter-increment:st}
+  .st::before{content:'0' counter(st);display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:17px;color:var(--g);margin-bottom:2px}
+  .bot{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+  .bot p{margin-top:7px}
+  .foot{margin-top:auto;background:var(--nv);color:var(--cream);padding:20px 52px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .foot .c{font-family:var(--serif);font-size:19px;font-style:normal;color:var(--cream)}
+  .foot .m{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--champ);text-align:right;line-height:1.9;white-space:nowrap}
+  .foot .m b{font-weight:500;color:#fff}
+  .spacer{flex:1}
+  @media print{@page{size:A4;margin:0}body{background:none;padding:0}.page{box-shadow:none}}
+  @media(max-width:840px){body{padding:0}.page{width:100%;height:auto;box-shadow:none}.in{padding:28px 22px 0}.two,.svc,.bot{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.foot{flex-direction:column;align-items:flex-start;padding:22px}.foot .m{text-align:left;white-space:normal}h1{font-size:30px}.spacer{display:none}.foot{margin-top:28px}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="in">
+    <div class="head"><img src="assets/logo-script.png" alt="LunaLune — Asia Brands · Global Reach"/><span>公司简介</span></div>
+    <h1>助力亚洲品牌在<em>北美扎根与成长</em></h1>
+    <p class="sub">连接亚洲优势与北美市场，提供从品牌战略到本地落地的专业支持。</p>
+    <div class="two">
+      <div class="card"><div class="k">服务对象</div><h2>我们服务怎样的品牌</h2><p>面向已在本土市场建立成熟产品、品牌或商业模式，并计划拓展北美市场的亚洲企业。</p><div class="chips"><span>餐饮食品</span><span>美妆个护</span><span>生活方式</span><span>科技与设计</span></div></div>
+      <div class="card navy"><div class="k">北美首站：温哥华</div><h2>为什么从温哥华开启北美布局</h2><ul><li>多元文化与成熟的亚洲消费群体</li><li>相对较低的市场进入与试错成本</li><li>逐步验证并拓展至西雅图、加州、多伦多及纽约的业务起点</li></ul></div>
+    </div>
+    <div class="sec"><div class="k">我们的服务</div><h2>我们如何助力品牌在北美成长</h2>
+      <div class="svc"><div class="s"><b>01</b><div><h3>品牌战略与定位</h3><p>明确目标消费者、竞争定位与品牌价值表达。</p></div></div><div class="s"><b>02</b><div><h3>市场进入规划</h3><p>规划目标市场、销售渠道、成本定价及阶段性进入路径。</p></div></div><div class="s"><b>03</b><div><h3>品牌本土化</h3><p>优化品牌名称、包装与传播内容，保留品牌本色，赢得本土认同。</p></div></div><div class="s"><b>04</b><div><h3>商业落地与执行支持</h3><p>对接本地合作伙伴，支持渠道拓展及市场启动，并提供持续的本地支持。</p></div></div></div>
+      <div class="note"><b>不确定从哪一步开始？</b>可先进行「商业可行性评估」，初步了解市场需求、准入要求及准备差距。</div>
+    </div>
+    <div class="sec"><div class="k">合作方式</div><h2>基于独特需求制定相应策略</h2><div class="steps"><div class="st">了解品牌与市场需求</div><div class="st">制定市场进入策略</div><div class="st">推进品牌本土化</div><div class="st">支持市场启动与落地</div></div></div>
+    <div class="bot">
+      <div><div class="k">我们的理念</div><h2>保留品牌本色，赢得本土认同</h2><p>我们相信，品牌的全球化不意味着失去自身特色，而是找到能够被新市场理解、信任和选择的表达方式。</p></div>
+      <div><div class="k">我们的团队</div><h2>连接太平洋两岸的本地团队</h2><p>常驻温哥华及亚洲主要城市，融合亚洲品牌经验与北美市场实践，提供跨文化、跨市场的专业支持。</p><div class="chips"><span>英语</span><span>普通话</span><span>粤语</span></div></div>
+    </div>
+    <div class="spacer"></div>
+  </div>
+  <div class="foot"><div class="c">让品牌的北美之旅，从一次对话开始。</div><div class="m"><b>hello@lunalune.ca</b> · lunalune.ca<br>加拿大温哥华</div></div>
+</div>
+</body>
+</html>

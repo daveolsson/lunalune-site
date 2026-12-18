@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>LunaLune — Company Summary</title>
+<meta name="robots" content="noindex"/>
+<link rel="icon" type="image/png" href="assets/favicon.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--nv:#0D1F3C;--deep:#0A1526;--g:#C9A84C;--gt:#A8842F;--champ:#EBD285;--iv:#FAF8F2;--cream:#F4EFE3;--line:#E4DFD0;--k:#0A1526;--mut:#52607A;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#DDD8CC;font-family:var(--sans);color:var(--k);padding:28px 16px;-webkit-font-smoothing:antialiased}
+  .page{width:794px;height:1123px;margin:0 auto;background:var(--iv);display:flex;flex-direction:column;box-shadow:0 30px 70px -30px rgba(13,31,60,.45);overflow:hidden}
+  .in{padding:30px 52px 0;flex:1;display:flex;flex-direction:column}
+  .head{display:flex;align-items:flex-end;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid var(--g)}
+  .head img{height:48px;display:block}
+  .head span{font-size:10px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gt)}
+  h1{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.16;color:var(--nv);margin-top:22px;text-wrap:balance;max-width:620px}
+  h1 em{color:var(--gt);font-style:italic}
+  .sub{font-size:12.8px;line-height:1.65;color:var(--mut);margin-top:12px;max-width:560px}
+  .k{font-size:9.5px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--gt)}
+  h2{font-family:var(--serif);font-weight:500;font-size:19px;line-height:1.25;color:var(--nv);margin-top:5px}
+  p{font-size:11.2px;line-height:1.62;color:var(--mut)}
+  .two{display:grid;grid-template-columns:1.12fr 1fr;gap:16px;margin-top:17px}
+  .card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}
+  .card p{margin-top:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .chips span{font-size:10.8px;color:var(--nv);border:1px solid var(--line);border-radius:30px;padding:4px 11px;background:var(--iv)}
+  .navy{background:var(--nv);border-color:var(--nv)}
+  .navy .k{color:var(--champ)}.navy h2{color:var(--cream)}
+  .navy ul{list-style:none;margin-top:10px}
+  .navy li{position:relative;padding-left:16px;font-size:11.2px;line-height:1.5;color:#D6DDE8;margin-top:6px}
+  .navy li::before{content:'';position:absolute;left:0;top:.62em;width:7px;height:1px;background:var(--g)}
+  .sec{margin-top:17px}
+  .svc{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin-top:10px}
+  .s{display:grid;grid-template-columns:30px 1fr;padding:9px 0;border-top:1px solid var(--line)}
+  .s b{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:19px;color:var(--g);line-height:1.1}
+  .s h3{font-family:var(--serif);font-weight:500;font-size:16.5px;color:var(--nv);line-height:1.25}
+  .s p{margin-top:4px}
+  .note{margin-top:6px;padding:11px 16px;background:var(--cream);border-left:2px solid var(--g);border-radius:0 8px 8px 0;font-size:11.2px;line-height:1.55;color:var(--k)}
+  .note b{font-weight:500;color:var(--nv)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px;counter-reset:st}
+  .st{position:relative;border-top:2px solid var(--g);padding-top:9px;font-size:11.2px;line-height:1.4;color:var(--nv);font-weight:500;counter-increment:st}
+  .st::before{content:'0' counter(st);display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:17px;color:var(--g);margin-bottom:2px}
+  .bot{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:17px;padding-top:18px;border-top:1px solid var(--line)}
+  .bot p{margin-top:7px}
+  .foot{margin-top:auto;background:var(--nv);color:var(--cream);padding:20px 52px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .foot .c{font-family:var(--serif);font-size:22px;font-style:italic;color:var(--cream)}
+  .foot .m{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--champ);text-align:right;line-height:1.9;white-space:nowrap}
+  .foot .m b{font-weight:500;color:#fff}
+  .spacer{flex:1}
+  @media print{@page{size:A4;margin:0}body{background:none;padding:0}.page{box-shadow:none}}
+  @media(max-width:840px){body{padding:0}.page{width:100%;height:auto;box-shadow:none}.in{padding:28px 22px 0}.two,.svc,.bot{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.foot{flex-direction:column;align-items:flex-start;padding:22px}.foot .m{text-align:left;white-space:normal}h1{font-size:30px}.spacer{display:none}.foot{margin-top:28px}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="in">
+    <div class="head"><img src="assets/logo-script.png" alt="LunaLune — Asia Brands · Global Reach"/><span>Company Summary</span></div>
+    <h1>Helping Asian brands <em>take root and thrive</em> in North America.</h1>
+    <p class="sub">LunaLune connects Asia&rsquo;s strengths with the North American market. We support you from brand strategy through to launch on the ground.</p>
+    <div class="two">
+      <div class="card"><div class="k">Who we work with</div><h2>Asian brands ready for North America</h2><p>Companies with an established product, brand or business model at home that plan to grow in North America.</p><div class="chips"><span>Food &amp; beverage</span><span>Beauty</span><span>Lifestyle</span><span>Tech &amp; design</span></div></div>
+      <div class="card navy"><div class="k">Why start in Vancouver</div><h2>A practical first step</h2><ul><li>Customers who already know Asian brands</li><li>Lower cost and risk to enter and test than a US launch</li><li>A base for Seattle, California, Toronto and New York</li></ul></div>
+    </div>
+    <div class="sec"><div class="k">What we do</div><h2>How we help your brand grow</h2>
+      <div class="svc"><div class="s"><b>01</b><div><h3>Brand Strategy &amp; Positioning</h3><p>Who your customer is here, who you compete with, and what your brand should stand for.</p></div></div><div class="s"><b>02</b><div><h3>Market-Entry Strategy</h3><p>Where to start, which channels to use, what it costs, and a phased plan with milestones.</p></div></div><div class="s"><b>03</b><div><h3>Localization</h3><p>Your name, packaging and messaging adapted so customers here understand them, while the brand stays your own.</p></div></div><div class="s"><b>04</b><div><h3>Launch &amp; Execution Support</h3><p>Introductions to local partners, a launch plan, and a local contact who stays with you after opening.</p></div></div></div>
+      <div class="note"><b>Not sure where to start?</b> Begin with a Market Readiness Scorecard: a short first assessment of demand, rules and gaps.</div>
+    </div>
+    <div class="sec"><div class="k">How we work</div><h2>Every brand gets its own plan</h2><div class="steps"><div class="st">Understand your brand</div><div class="st">Plan the market entry</div><div class="st">Localize the brand</div><div class="st">Launch and support</div></div></div>
+    <div class="bot">
+      <div><div class="k">What we believe</div><h2>Rooted there, fluent here.</h2><p>A brand doesn&rsquo;t have to lose what makes it distinct to succeed abroad. It has to be understood, trusted and chosen by customers in its new market.</p></div>
+      <div><div class="k">Our team</div><h2>One team, both sides of the Pacific</h2><p>Based in Vancouver and in major cities across Asia, with experience building brands in Asia and launching businesses in North America.</p><div class="chips"><span>English</span><span>Mandarin</span><span>Cantonese</span></div></div>
+    </div>
+    <div class="spacer"></div>
+  </div>
+  <div class="foot"><div class="c">Let&rsquo;s start with a conversation.</div><div class="m"><b>hello@lunalune.ca</b> · lunalune.ca<br>Vancouver, BC</div></div>
+</div>
+</body>
+</html>

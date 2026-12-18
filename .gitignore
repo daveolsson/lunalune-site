@@ -1,0 +1,32 @@
+# Secrets and local env (none in the site today; kept out just in case)
+.env
+.env.*
+*.pem
+*.key
+
+# Netlify CLI local state
+.netlify/
+
+# Node / build output (not used today: the site is plain static files)
+node_modules/
+dist/
+build/
+_site/
+.next/
+.cache/
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Claude local working folders
+.claude/
+**/.claude/
+
+# Logs and backups
+*.log
+*.bak
