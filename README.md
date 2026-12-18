@@ -42,6 +42,7 @@ The Netlify project for lunalune.ca is linked to this repository (since Dec 18, 
 
 - Every merge into `main` goes live on lunalune.ca automatically.
 - Every pull request gets its own Deploy Preview link from Netlify, so you can check a change before merging.
+- The repository is public (Netlify's free plan only builds commits from other people on public repos). It holds only the website files, nothing private.
 - No more manual uploads. A drag-and-drop upload would still work, but the next merge would replace it.
 
 ## Making changes
