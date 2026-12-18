@@ -34,16 +34,19 @@ Then open http://localhost:8000 in a browser.
 
 The contact forms use Netlify Forms, so they only send on the live site, not in a local preview.
 
-## How it deploys today
+## How it deploys
 
 Netlify hosts the site. `netlify.toml` publishes this folder as is (`publish = "."`), with no build command.
 
-Deploys are manual: Dave uploads the folder to Netlify himself. This repository is not connected to Netlify yet, so pushing here does not change the live site.
+The Netlify project for lunalune.ca is linked to this repository (since Dec 18, 2026):
+
+- Every merge into `main` goes live on lunalune.ca automatically.
+- Every pull request gets its own Deploy Preview link from Netlify, so you can check a change before merging.
+- No more manual uploads. A drag-and-drop upload would still work, but the next merge would replace it.
 
 ## Making changes
 
 1. Make a branch for the change.
 2. Edit and preview locally.
-3. Open a pull request on GitHub.
-4. Review it, then merge into `main`.
-5. Deploy to Netlify (manual, as above).
+3. Open a pull request on GitHub and check its Netlify Deploy Preview.
+4. Review it, then merge into `main`. Netlify publishes it.
